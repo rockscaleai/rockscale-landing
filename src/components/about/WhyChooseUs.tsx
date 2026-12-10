@@ -38,7 +38,7 @@ const reasons = [
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
       </svg>
     ),
-    label: 'Enterprise-grade security',
+    label: 'Private & secure by default',
   },
   {
     id: 5,
@@ -62,27 +62,20 @@ const reasons = [
 
 const WhyChooseUs = () => {
   return (
-    <section className="relative overflow-hidden bg-white py-20 md:py-28 lg:py-32" aria-labelledby="why-clients-choose-heading">
+    <section className="relative overflow-hidden bg-white py-14 md:py-20" aria-labelledby="why-clients-choose-heading">
       <div className="main-container relative z-10">
-        <div className="grid grid-cols-1 items-center gap-14 lg:grid-cols-2 lg:gap-20 xl:gap-24">
+        <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-16">
           
           {/* Left copy */}
           <div className="order-2 lg:order-1">
-            <RevealAnimation delay={0.1}>
-              <div className="mb-6">
-                <span className="badge badge-green-v2">Why Clients Choose Us</span>
-              </div>
-            </RevealAnimation>
             <RevealAnimation delay={0.2}>
-              <h2 id="why-clients-choose-heading" className="mb-8 text-4xl font-medium tracking-tight text-secondary md:text-5xl lg:text-[52px] lg:leading-[1.15]">
-                Built for mission-critical enterprise systems
+              <h2 id="why-clients-choose-heading" className="mb-6 text-4xl font-medium tracking-tight text-secondary md:text-5xl lg:leading-[1.15]">
+                Built for work you can rely on
               </h2>
             </RevealAnimation>
             <RevealAnimation delay={0.3}>
-              <p className="mb-12 text-lg leading-relaxed text-secondary/70">
-                Organizations trust us with their most sensitive data and core operations because
-                we prioritize security, scalability, and measurable outcomes over hype. We are
-                engineers, not just consultants.
+              <p className="mb-8 text-lg leading-relaxed text-secondary/70">
+                Businesses trust us with their data and daily operations because we focus on security, reliability, and practical results over hype.
               </p>
             </RevealAnimation>
             <ul className="grid grid-cols-1 gap-2 sm:grid-cols-2 sm:gap-4">
@@ -113,7 +106,6 @@ const WhyChooseUs = () => {
                     className="w-full h-auto object-cover transition-transform duration-700 hover:scale-105"
                     quality={90}
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-secondary/40 to-transparent" />
                 </figure>
                 
                 {/* Decorative Glow Elements */}

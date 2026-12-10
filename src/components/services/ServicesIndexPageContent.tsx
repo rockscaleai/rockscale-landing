@@ -1,74 +1,167 @@
-
 'use client';
 
 import React from 'react';
 import Link from 'next/link';
 import CoreServices from '@/components/services/CoreServices';
 
-const sectionTitleClass = "text-4xl font-medium tracking-tight text-secondary md:text-5xl lg:text-[52px] lg:leading-[1.1]";
-const sectionTextClass = "text-lg leading-relaxed text-secondary/70";
-
 const HeroSection = () => (
-  <section className="relative overflow-hidden bg-[#061225] pt-32 pb-24 md:pt-40 md:pb-32">
-    <div className="absolute inset-0 bg-[url('/images/noise.png')] opacity-[0.03] mix-blend-overlay -z-20" />
-    <div className="absolute -top-40 -right-40 -z-10 h-[800px] w-[800px] rounded-full bg-[#25CA22]/15 blur-[150px]" />
-    <div className="absolute top-1/2 left-0 -z-10 h-[600px] w-[600px] -translate-y-1/2 -translate-x-1/2 rounded-full bg-[#7E57FD]/15 blur-[120px]" />
-    
+  <section className="relative overflow-hidden bg-[#061225] pt-32 pb-16 md:pt-40 md:pb-20">
     <div className="main-container relative z-10 text-center">
-      <span className="badge badge-green-v2 mb-6 inline-block">Our Services</span>
-      <h1 className="mx-auto max-w-4xl text-5xl font-medium tracking-tight text-white md:text-6xl lg:text-[72px] lg:leading-[1.05]">
-        Enterprise AI <br className="hidden md:block"/>
-        <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#25CA22] to-[#7E57FD]">Engineering & Strategy</span>
+      <h1 className="mx-auto max-w-4xl text-4xl font-medium tracking-tight text-white md:text-6xl lg:text-[68px] lg:leading-[1.08]">
+        Practical AI Services <br className="hidden md:block" />
+        <span className="text-[#25CA22]">Built for Your Business</span>
       </h1>
-      <p className="mx-auto mt-8 max-w-2xl text-xl leading-relaxed text-white/70">
-        We bridge the gap between AI ambition and execution. From high-level strategic roadmaps to deep technical implementation, we build systems that drive real business value.
+      <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-white/70 md:text-xl">
+        From planning where AI fits to building custom tools and supporting your team—we make AI simple, reliable, and useful.
       </p>
     </div>
   </section>
 );
 
+const ValuePropositionSection = () => (
+  <section className="border-b border-secondary/5 bg-[#f4f5f8] py-14 md:py-16">
+    <div className="main-container">
+      <div className="rounded-[28px] border border-secondary/10 bg-white p-8 shadow-[0_12px_36px_rgba(6,18,37,0.04)] md:p-12">
+        <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
+          {/* Left: Core Message */}
+          <div className="lg:col-span-7">
+            <h2 className="text-3xl font-medium tracking-tight text-secondary md:text-4xl lg:text-[42px] lg:leading-[1.15]">
+              AI that works in daily life,{' '}
+              <span className="text-secondary/45">not just in demos.</span>
+            </h2>
+            <p className="mt-4 max-w-xl text-base leading-relaxed text-secondary/70 md:text-lg">
+              We handle the data, setup, and security so your team gets practical tools that save time and deliver real results.
+            </p>
+          </div>
+
+          {/* Right: 3 Simple Visual Pillars */}
+          <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-3 lg:col-span-5 lg:grid-cols-1">
+            {[
+              {
+                title: 'Clean Data',
+                desc: 'Organized and connected so AI gives accurate answers.',
+                color: 'bg-[#25CA22]/10 text-[#25CA22]',
+                icon: (
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth={1.8}
+                    d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4"
+                  />
+                ),
+              },
+              {
+                title: 'Smooth Setup',
+                desc: 'Plugs directly into the tools your team already uses.',
+                color: 'bg-[#7E57FD]/10 text-[#7E57FD]',
+                icon: (
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth={1.8}
+                    d="M13 10V3L4 14h7v7l9-11h-7z"
+                  />
+                ),
+              },
+              {
+                title: 'Private & Secure',
+                desc: 'Your company data stays safe and under your control.',
+                color: 'bg-[#25CA22]/10 text-[#25CA22]',
+                icon: (
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth={1.8}
+                    d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"
+                  />
+                ),
+              },
+            ].map((item) => (
+              <div
+                key={item.title}
+                className="flex items-start gap-4 rounded-2xl border border-secondary/5 bg-[#f4f5f8]/70 p-4">
+                <div
+                  className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl ${item.color}`}>
+                  <svg className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    {item.icon}
+                  </svg>
+                </div>
+                <div>
+                  <h3 className="text-sm font-semibold text-secondary">{item.title}</h3>
+                  <p className="mt-0.5 text-xs leading-relaxed text-secondary/65">{item.desc}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+);
+
 const MethodologySection = () => (
-  <section className="relative z-0 overflow-hidden bg-white py-24 md:py-32 border-t border-secondary/5">
-    
+  <section className="relative z-0 overflow-hidden border-t border-secondary/5 bg-white py-16 md:py-20">
     <div className="main-container relative z-10">
-      <div className="grid gap-16 lg:grid-cols-12">
-        
+      <div className="grid gap-10 lg:grid-cols-12 lg:gap-14">
         {/* Left: Sticky Header */}
         <div className="lg:col-span-5 lg:sticky lg:top-32 lg:h-fit">
-          <span className="badge badge-green-v2 mb-6 inline-block">Delivery Methodology</span>
-          <h2 className="text-4xl font-medium tracking-tight text-secondary md:text-5xl lg:text-[56px] lg:leading-[1.1]">
-            How We <br className="hidden lg:block"/> Deliver
+          <h2 className="text-4xl font-medium tracking-tight text-secondary md:text-5xl lg:leading-[1.1]">
+            Simple, clear <br className="hidden lg:block" /> delivery
           </h2>
-          <p className="mt-8 text-lg leading-relaxed text-secondary/70 max-w-md">
-            We follow a rigorous, engineering-first methodology to ensure that every AI system we build is secure, scalable, and actually creates business value.
+          <p className="mt-5 max-w-md text-lg leading-relaxed text-secondary/70">
+            Four straightforward steps to take you from an idea to a working AI tool your team owns and trusts.
           </p>
         </div>
 
         {/* Right: Vertical Stack */}
-        <div className="lg:col-span-7 flex flex-col gap-6">
+        <div className="flex flex-col gap-5 lg:col-span-7">
           {[
-            { num: '01', title: 'Discovery & Blueprinting', desc: 'We assess your data maturity, evaluate technical constraints, and define strict KPIs before writing a single line of code.', color: '#25CA22' },
-            { num: '02', title: 'Architecture & Prototyping', desc: 'We design the system architecture, select the right foundation models, and build high-fidelity prototypes to validate the technical approach.', color: '#7E57FD' },
-            { num: '03', title: 'Engineering & Integration', desc: 'We build the production-grade application, wire up data pipelines, implement security guardrails, and integrate with your existing APIs.', color: '#f97316' },
-            { num: '04', title: 'Handoff & Enablement', desc: 'We don\'t lock you in. We conduct extensive code reviews with your internal team and provide full technical documentation for seamless handoff.', color: '#5391f5' },
+            {
+              num: '01',
+              title: 'Understand & Plan',
+              desc: 'We review your workflows and data, then agree on clear goals, timeline, and budget before we build.',
+              color: '#25CA22',
+            },
+            {
+              num: '02',
+              title: 'Build a Working Version',
+              desc: 'We pick the right tools and build an early working version fast so your team can test it right away.',
+              color: '#7E57FD',
+            },
+            {
+              num: '03',
+              title: 'Connect & Secure',
+              desc: 'We connect everything to your existing systems, add safety checks, and make sure your data stays private.',
+              color: '#25CA22',
+            },
+            {
+              num: '04',
+              title: 'Launch & Train Your Team',
+              desc: 'No vendor lock-in. We hand over clean documentation and train your staff to use and manage the tools.',
+              color: '#7E57FD',
+            },
           ].map((item, idx) => (
-            <div key={idx} className="group relative overflow-hidden rounded-[32px] border border-secondary/5 bg-[#f4f5f8]/50 p-8 md:p-10 transition-all duration-500 hover:-translate-y-1 hover:bg-white hover:shadow-[0_20px_40px_rgba(6,18,37,0.06)] hover:border-secondary/10">
-              
-              <div className="absolute -right-6 -top-10 z-0 text-[180px] font-black leading-none text-secondary/[0.03] transition-transform duration-700 group-hover:-translate-x-4 group-hover:scale-110">
-                {item.num}
-              </div>
-              
-              <div className="absolute left-0 top-0 z-10 h-full w-1.5 transition-all duration-500 group-hover:w-2" style={{ backgroundColor: item.color }} />
-              
-              <div className="relative z-20 flex flex-col sm:flex-row gap-6 sm:gap-8 items-start">
-                 <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-white shadow-sm border border-secondary/5 transition-transform duration-500 group-hover:scale-110 group-hover:-rotate-3">
-                    <span className="text-2xl font-black" style={{ color: item.color }}>{item.num}</span>
-                 </div>
-                 
-                 <div className="pt-2">
-                    <h3 className="text-2xl font-bold tracking-tight text-secondary mb-3">{item.title}</h3>
-                    <p className="text-[15px] leading-relaxed text-secondary/70 max-w-lg">{item.desc}</p>
-                 </div>
+            <div
+              key={idx}
+              className="group relative overflow-hidden rounded-[24px] border border-secondary/5 bg-[#f4f5f8]/60 p-6 md:p-8 transition-all duration-300 hover:-translate-y-1 hover:border-secondary/10 hover:bg-white hover:shadow-[0_16px_32px_rgba(6,18,37,0.06)]">
+              <div
+                className="absolute left-0 top-0 z-10 h-full w-1.5"
+                style={{ backgroundColor: item.color }}
+              />
+              <div className="relative z-20 flex flex-col items-start gap-5 sm:flex-row sm:gap-6">
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-secondary/5 bg-white shadow-xs">
+                  <span className="text-lg font-black" style={{ color: item.color }}>
+                    {item.num}
+                  </span>
+                </div>
+                <div>
+                  <h3 className="mb-2 text-xl font-bold tracking-tight text-secondary">
+                    {item.title}
+                  </h3>
+                  <p className="max-w-lg text-[15px] leading-relaxed text-secondary/70">
+                    {item.desc}
+                  </p>
+                </div>
               </div>
             </div>
           ))}
@@ -79,50 +172,34 @@ const MethodologySection = () => (
 );
 
 const FinalCTASection = () => (
-  <section className="relative overflow-hidden bg-[#061225] py-24 md:py-40">
-    <div className="absolute inset-0 bg-[url('/images/noise.png')] opacity-[0.03] mix-blend-overlay -z-20" />
-    <div className="absolute left-0 top-0 -z-10 h-[800px] w-[800px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#7E57FD]/20 blur-[150px]" />
-    <div className="absolute bottom-0 right-0 -z-10 h-[600px] w-[600px] translate-x-1/3 translate-y-1/3 rounded-full bg-[#25CA22]/20 blur-[120px]" />
-    
-    <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.03)_1px,transparent_1px)] bg-[size:64px_64px] [mask-image:radial-gradient(ellipse_60%_60%_at_50%_50%,#000_10%,transparent_100%)] pointer-events-none -z-10" />
-
+  <section className="relative overflow-hidden bg-[#061225] py-16 md:py-24">
     <div className="main-container relative z-10 text-center">
-      <span className="rounded-full border border-white/10 bg-white/5 px-4 py-2 text-xs font-bold uppercase tracking-widest text-[#25CA22] mb-8 inline-block shadow-sm">
-        Start Your AI Journey
-      </span>
-      <h2 className="mx-auto max-w-4xl text-4xl font-medium tracking-tight text-white md:text-6xl lg:text-[72px] lg:leading-[1.05]">
-        Ready to Build <br className="hidden md:block" />
-        <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#25CA22] to-[#7E57FD]">The Future?</span>
+      <h2 className="mx-auto max-w-3xl text-4xl font-medium tracking-tight text-white md:text-5xl lg:text-[60px] lg:leading-[1.08]">
+        Ready to put AI to work <br className="hidden md:block" />
+        <span className="text-[#25CA22]">in your business?</span>
       </h2>
-      <p className="mx-auto mt-8 max-w-2xl text-[19px] leading-relaxed text-white/60">
-        Let's discuss your AI strategy, explore high-ROI use cases, and architect a solution that sets your enterprise apart.
+      <p className="mx-auto mt-6 max-w-xl text-lg leading-relaxed text-white/70">
+        Book a free 30-minute call. We will look at your workflows and show you the simplest ways AI can save you time.
       </p>
-      
-      <div className="mt-12 flex flex-col items-center justify-center gap-5 sm:flex-row">
+
+      <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
         <Link
           href="/contact-us"
-          className="group relative inline-flex items-center justify-center gap-3 overflow-hidden rounded-full bg-[#25CA22] px-10 py-5 text-[15px] font-bold text-white transition-all hover:-translate-y-1 hover:bg-[#20b21e] hover:shadow-[0_15px_30px_rgba(37,202,34,0.3)]">
-          <span className="relative z-10">Schedule a Discovery Call</span>
-          <svg className="relative z-10 h-5 w-5 transition-transform group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M17 8l4 4m0 0l-4 4m4-4H3" />
+          className="group relative inline-flex items-center justify-center gap-3 rounded-full bg-[#25CA22] px-8 py-4 text-[15px] font-bold text-secondary transition-all hover:-translate-y-1 hover:bg-white hover:text-secondary">
+          <span>Book a Free AI Call</span>
+          <svg
+            className="h-5 w-5 transition-transform group-hover:translate-x-1"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor">
+            <path
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              strokeWidth={2.5}
+              d="M17 8l4 4m0 0l-4 4m4-4H3"
+            />
           </svg>
         </Link>
-      </div>
-    </div>
-  </section>
-);
-
-const ValuePropositionSection = () => (
-  <section className="bg-white py-24 md:py-32 border-b border-secondary/5">
-    <div className="main-container text-center">
-      <div className="mx-auto max-w-4xl space-y-8">
-        <h2 className="text-3xl font-medium tracking-tight text-secondary md:text-4xl lg:text-5xl leading-tight">
-          We build AI that works in production, <br className="hidden md:block"/>
-          <span className="text-secondary/60">not just in notebooks.</span>
-        </h2>
-        <p className="mx-auto max-w-3xl text-xl leading-relaxed text-secondary/70">
-          Scaling AI is rarely an algorithm problem—it's an engineering problem. We help enterprises overcome data fragmentation, security constraints, and infrastructure limits to deploy robust AI solutions that generate measurable ROI.
-        </p>
       </div>
     </div>
   </section>
@@ -136,9 +213,6 @@ const ServicesIndexPageContent = () => {
       <CoreServices />
       <MethodologySection />
       <FinalCTASection />
-      
-      {/* Small white spacing to transition into global footer */}
-      <div className="h-12 w-full bg-white" />
     </div>
   );
 };

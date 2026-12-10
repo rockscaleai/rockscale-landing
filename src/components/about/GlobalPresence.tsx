@@ -5,9 +5,9 @@ import RevealAnimation from '../animation/RevealAnimation';
 import globeImg from '@public/images/rockscale-globe.jpg';
 
 const locations = [
-  { id: 'ng', name: 'Nigeria, Africa', flag: '🇳🇬' },
-  { id: 'us', name: 'United States, America', flag: '🇺🇸' },
-  { id: 'uk', name: 'United Kingdom, Europe', flag: '🇬🇧' },
+  { id: 'ng', name: 'Nigeria', flag: '🇳🇬' },
+  { id: 'us', name: 'United States', flag: '🇺🇸' },
+  { id: 'uk', name: 'United Kingdom', flag: '🇬🇧' },
 ];
 
 const GlobalPresence = () => {
@@ -22,29 +22,23 @@ const GlobalPresence = () => {
   }, []);
 
   return (
-    <section className="relative overflow-hidden bg-background-3 py-20 md:py-28 lg:py-32">
+    <section className="relative overflow-hidden bg-background-3 py-14 md:py-20">
       <div className="absolute inset-0 z-0 bg-[url('/images/noise.png')] opacity-[0.03]" />
       
       <div className="main-container relative z-10">
-        <div className="grid grid-cols-1 items-center gap-16 lg:grid-cols-2 lg:gap-20">
+        <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2 lg:gap-16">
           
           {/* Left Side: Content */}
-          <div className="space-y-10">
+          <div className="space-y-8">
             <div>
-              <RevealAnimation delay={0.1}>
-                <div className="mb-6">
-                  <span className="badge badge-green-v2">Global Reach</span>
-                </div>
-              </RevealAnimation>
-              
               <RevealAnimation delay={0.2}>
-                <h2 className="mb-6 text-4xl font-medium tracking-tight text-secondary md:text-5xl lg:text-[52px] lg:leading-[1.1]">
-                  Our Global Presence
+                <h2 className="mb-5 text-4xl font-medium tracking-tight text-secondary md:text-5xl lg:leading-[1.1]">
+                  Where we work
                 </h2>
               </RevealAnimation>
               <RevealAnimation delay={0.3}>
                 <p className="text-lg leading-relaxed text-secondary/70">
-                  We deliver world-class AI consulting and infrastructure solutions across multiple continents. Wherever you are, our distributed enterprise teams are ready to scale your operations.
+                  We work with clients across multiple time zones. Wherever your team is based, our engineers are ready to support you.
                 </p>
               </RevealAnimation>
             </div>
@@ -60,9 +54,9 @@ const GlobalPresence = () => {
                         : 'border-stroke-3 bg-white/50 hover:bg-white hover:shadow-sm'
                     }`}
                   >
-                    {/* Background subtle pulse for active */}
+                    {/* Background subtle highlight for active */}
                     {activeLocation === idx && (
-                      <div className="absolute inset-0 bg-gradient-to-r from-[#25CA22]/5 to-transparent opacity-50" />
+                      <div className="absolute inset-0 bg-[#25CA22]/5 opacity-50" />
                     )}
 
                     <div className="relative flex h-14 w-14 shrink-0 items-center justify-center rounded-[16px] bg-[#f4f5f8] text-2xl shadow-inner transition-transform duration-500 group-hover:scale-105">
@@ -73,9 +67,9 @@ const GlobalPresence = () => {
                       <h4 className="text-xl font-semibold tracking-tight text-secondary">{loc.name}</h4>
                       <p className="mt-0.5 text-sm font-medium text-secondary/60">
                         {activeLocation === idx ? (
-                          <span className="text-[#25CA22] font-semibold tracking-wide uppercase text-[11px]">Active Data Node</span>
+                          <span className="text-[#25CA22] font-semibold tracking-wide uppercase text-[11px]">Active Hub</span>
                         ) : (
-                          <span className="uppercase tracking-wide text-[11px]">Regional Hub</span>
+                          <span className="uppercase tracking-wide text-[11px]">Regional Team</span>
                         )}
                       </p>
                     </div>
@@ -106,9 +100,6 @@ const GlobalPresence = () => {
                     quality={95}
                     priority
                   />
-                  
-                  {/* Overlay Gradient */}
-                  <div className="absolute inset-0 bg-gradient-to-t from-background-3/80 via-transparent to-transparent mix-blend-multiply" />
                 </figure>
                 
                 {/* Decorative Background Glows */}

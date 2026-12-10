@@ -10,7 +10,7 @@ const Comment = () => {
         <div className="mb-[70px] space-y-4">
           <h5 className="text-heading-4">Comments</h5>
           <div className="flex items-center gap-3">
-            <figure className="size-14 overflow-hidden rounded-2xl bg-linear-[156deg,_#FFF_32.92%,_#A585FF_91%]">
+            <figure className="size-14 overflow-hidden rounded-2xl bg-[#A585FF]">
               <Image
                 src={avatar}
                 className="object-cover object-center"

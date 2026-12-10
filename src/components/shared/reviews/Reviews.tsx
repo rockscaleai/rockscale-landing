@@ -29,9 +29,6 @@ const Reviews = () => {
 
       <RevealAnimation delay={0.4}>
         <div className="relative">
-          <div className="from-background-3 dark:from-background-7 absolute top-0 left-0 z-40 h-full w-[10%] bg-gradient-to-r to-transparent" />
-          <div className="from-background-3 dark:from-background-7 absolute top-0 right-0 z-40 h-full w-[10%] bg-gradient-to-l to-transparent" />
-
           <Marquee autoFill pauseOnHover speed={30}>
             <div className="flex items-center gap-8">
               {testimonials.map((testimonial) => (
@@ -46,7 +43,7 @@ const Reviews = () => {
                         <Image
                           src={testimonial.avatar}
                           alt="avatar"
-                          className="h-full w-full bg-linear-[156deg,#83E7EE_2.92%,#C6F56F_91%]"
+                          className="h-full w-full bg-[#25CA22]"
                           width={48}
                           height={48}
                         />

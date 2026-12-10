@@ -20,7 +20,7 @@
     "ctaHref": "/pricing",
     "ctaText": "Get started",
     "isSecondary": true,
-    "withGradientImg": true,
+    "withGradientImg": false,
     "cells": [
       { "type": "text", "value": "Up to 10" },
       { "type": "icon" },

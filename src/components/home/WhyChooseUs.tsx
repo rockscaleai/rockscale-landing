@@ -9,35 +9,30 @@ import LinkButton from '../ui/button/LinkButton';
 const differentiators = [
   {
     id: '01',
-    title: 'Enterprise-Grade Architecture',
-    text: 'Robust, scalable, and secure AI solutions engineered for the enterprise from day one.',
+    title: 'Built Around Your Business',
+    text: 'We choose the right AI tools for your exact needs and budget, so you are never locked into one vendor.',
   },
   {
     id: '02',
-    title: 'End-to-End Delivery',
-    text: 'Comprehensive support, from strategy and AI system design to full deployment.',
+    title: 'Accurate & Reliable',
+    text: 'We test every AI tool thoroughly before launch so you can trust the answers and results it gives your team.',
   },
   {
     id: '03',
-    title: 'Multi-Cloud Expertise',
-    text: 'Deep architectural expertise across AWS, Google Cloud, and Azure environments.',
+    title: 'Fast From Idea to Launch',
+    text: 'Our engineers work closely with your team to go from a simple idea to a working tool in weeks, not months.',
   },
   {
     id: '04',
-    title: 'Security & Compliance',
-    text: 'Data security and compliance frameworks built into every layer of our infrastructure.',
+    title: 'Private & Secure',
+    text: 'Your company data stays private, protected, and fully under your control at every step.',
   },
-];
-
-const stats = [
-  { value: '3×', unit: '', label: 'Faster AI Delivery' },
-  { value: '100%', unit: '', label: 'Outcome Focused' },
 ];
 
 const WhyChooseUs = () => {
   return (
     <section
-      className="relative overflow-hidden bg-[#ebecef] py-20 md:py-[120px] lg:py-[160px]"
+      className="relative overflow-hidden bg-[#ebecef] py-14 md:py-20 lg:py-24"
       aria-labelledby="why-rockscale-heading"
     >
       {/* ── Ambient Background Glows ── */}
@@ -47,31 +42,23 @@ const WhyChooseUs = () => {
       </div>
 
       <div className="main-container relative z-10">
-        <div className="grid grid-cols-1 items-center gap-16 lg:grid-cols-12 lg:gap-20">
+        <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14">
           
           {/* ── Left Column (Content) ── */}
           <div className="lg:col-span-6 lg:pr-8">
-            <div className="space-y-10">
+            <div className="space-y-6">
               
               {/* Header */}
               <div className="space-y-6">
-                <RevealAnimation delay={0.1}>
-                  <span className="badge badge-green">
-                    Why RockScale
-                  </span>
-                </RevealAnimation>
-                
                 <RevealAnimation delay={0.2}>
                   <h2 id="why-rockscale-heading" className="text-4xl font-medium tracking-tight text-secondary md:text-5xl lg:text-[52px] lg:leading-[1.1]">
-                    Why companies trust RockScale to deliver
+                    Why businesses trust RockScale to deliver
                   </h2>
                 </RevealAnimation>
                 
                 <RevealAnimation delay={0.3}>
                   <p className="max-w-[540px] text-lg leading-relaxed text-secondary/70">
-                    AI projects fail when they are treated as technology experiments instead of business
-                    programmes. We are engineers and strategists who focus on measurable outcomes — reduced
-                    costs, faster operations, and sustainable competitive advantages.
+                    AI fails when it is treated as a side experiment instead of a real business tool. We focus on simple, practical results—saving you time, lowering costs, and helping your team get more done.
                   </p>
                 </RevealAnimation>
               </div>
@@ -127,10 +114,8 @@ const WhyChooseUs = () => {
                     className="h-auto w-full object-cover transition-transform duration-700 ease-in-out hover:scale-105"
                     quality={95}
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-white/40 via-transparent to-transparent opacity-80" />
                 </figure>
-
-                </div>
+              </div>
             </RevealAnimation>
           </div>
 

@@ -1,132 +1,227 @@
-
 'use client';
 
-import React from 'react';
+import React, { useState } from 'react';
 
 const HeroSection = () => (
-  <section className="relative overflow-hidden bg-[#061225] pt-32 pb-24 md:pt-40 md:pb-32">
-    <div className="absolute inset-0 bg-[url('/images/noise.png')] opacity-[0.03] mix-blend-overlay -z-20" />
-    <div className="absolute -top-40 -left-40 -z-10 h-[800px] w-[800px] rounded-full bg-[#7E57FD]/20 blur-[150px]" />
-    
+  <section className="relative overflow-hidden bg-[#061225] pt-32 pb-16 md:pt-40 md:pb-20">
     <div className="main-container relative z-10 text-center">
-      <span className="badge badge-green-v2 mb-6 inline-block">Contact Us</span>
-      <h1 className="mx-auto max-w-4xl text-5xl font-medium tracking-tight text-white md:text-6xl lg:text-[72px] lg:leading-[1.05]">
-        Get in <br className="hidden md:block"/>
-        <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#25CA22] to-[#7E57FD]">Touch</span>
+      <h1 className="mx-auto max-w-4xl text-4xl font-medium tracking-tight text-white md:text-6xl lg:text-[68px] lg:leading-[1.08]">
+        Get in <span className="text-[#25CA22]">Touch</span>
       </h1>
-      <p className="mx-auto mt-8 max-w-2xl text-xl leading-relaxed text-white/70">
-        Whether you have a specific technical challenge or just want to explore what's possible with AI, our team of enterprise architects is ready to talk.
+      <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-white/75 md:text-xl">
+        Whether you have a project in mind or just want to see how AI can help your business, our team is ready to talk.
       </p>
     </div>
   </section>
 );
 
-const ContactSection = () => (
-  <section className="bg-[#f4f5f8] py-24 md:py-32">
-    <div className="main-container max-w-6xl">
-      
-      <div className="grid gap-16 lg:grid-cols-12">
-        
-        {/* Left Side: Contact Info & Process */}
-        <div className="lg:col-span-5">
-           <h3 className="text-3xl font-bold tracking-tight text-secondary mb-6">Let's build something.</h3>
-           <p className="text-lg leading-relaxed text-secondary/70 mb-10">
-             Fill out the form to schedule a discovery call. We typically respond within 24 hours.
-           </p>
-           
-           <div className="space-y-8 mb-12">
-             <div className="flex gap-4 items-start">
-                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white shadow-sm border border-secondary/5">
-                   <span className="ns-shape-8 text-xl text-[#25CA22]" />
-                </div>
-                <div>
-                   <p className="font-bold text-secondary text-[15px] mb-1">Email Us</p>
-                   <p className="text-secondary/70 text-sm">hello@rockscale.ai</p>
-                </div>
-             </div>
-             
-             <div className="flex gap-4 items-start">
-                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white shadow-sm border border-secondary/5">
-                   <span className="ns-shape-41 text-xl text-[#7E57FD]" />
-                </div>
-                <div>
-                   <p className="font-bold text-secondary text-[15px] mb-1">Global Delivery</p>
-                   <p className="text-secondary/70 text-sm">Headquartered in the US, with engineering hubs worldwide.</p>
-                </div>
-             </div>
-           </div>
+const ContactSection = () => {
+  const [submitted, setSubmitted] = useState(false);
 
-           <div className="rounded-[24px] bg-white p-8 border border-secondary/5 shadow-[0_4px_20px_rgba(0,0,0,0.02)]">
-              <p className="font-bold text-secondary text-[15px] mb-6 uppercase tracking-wider">What happens next?</p>
-              
-              <div className="relative pl-6 border-l-2 border-secondary/10 space-y-6">
-                 <div className="relative">
-                    <div className="absolute -left-[31px] top-1 h-3 w-3 rounded-full bg-[#25CA22]" />
-                    <p className="font-bold text-secondary text-[14px]">1. Discovery Call</p>
-                    <p className="text-secondary/60 text-[13px] mt-1">A 30-minute technical consultation.</p>
-                 </div>
-                 <div className="relative">
-                    <div className="absolute -left-[31px] top-1 h-3 w-3 rounded-full bg-[#7E57FD]" />
-                    <p className="font-bold text-secondary text-[14px]">2. Blueprinting</p>
-                    <p className="text-secondary/60 text-[13px] mt-1">We assess your architecture & data.</p>
-                 </div>
-                 <div className="relative">
-                    <div className="absolute -left-[31px] top-1 h-3 w-3 rounded-full bg-[#f97316]" />
-                    <p className="font-bold text-secondary text-[14px]">3. Proposal & Execution</p>
-                    <p className="text-secondary/60 text-[13px] mt-1">We define scope, KPIs, and start building.</p>
-                 </div>
+  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    setSubmitted(true);
+  };
+
+  return (
+    <section className="bg-[#f4f5f8] py-14 md:py-20">
+      <div className="main-container max-w-6xl">
+        <div className="grid gap-12 lg:grid-cols-12 lg:gap-14">
+          {/* Left Side: Contact Info & Process */}
+          <div className="lg:col-span-5">
+            <h2 className="mb-4 text-3xl font-bold tracking-tight text-secondary">
+              Let&apos;s talk about your goals.
+            </h2>
+            <p className="mb-8 text-base leading-relaxed text-secondary/70 md:text-lg">
+              Fill out the form to book a free 30-minute call. We typically reply within 24 hours.
+            </p>
+
+            <div className="mb-10 space-y-6">
+              <div className="flex items-start gap-4">
+                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-secondary/5 bg-white shadow-xs">
+                  <span className="ns-shape-8 text-lg text-[#25CA22]" />
+                </div>
+                <div>
+                  <p className="mb-0.5 text-[15px] font-bold text-secondary">Email Us</p>
+                  <a
+                    href="mailto:hello@rockscale.ai"
+                    className="text-sm text-secondary/70 transition-colors hover:text-[#25CA22]">
+                    hello@rockscale.ai
+                  </a>
+                </div>
               </div>
-           </div>
-        </div>
 
-        {/* Right Side: Form */}
-        <div className="lg:col-span-7">
-           <div className="rounded-[32px] bg-white p-8 md:p-12 border border-secondary/5 shadow-[0_20px_40px_rgba(6,18,37,0.06)]">
-              <form className="space-y-6">
-                 <div className="grid gap-6 md:grid-cols-2">
-                    <div className="space-y-2">
-                       <label className="text-xs font-bold uppercase tracking-wider text-secondary/60 ml-1">First Name</label>
-                       <input type="text" placeholder="John" className="w-full rounded-xl border border-secondary/10 bg-[#f4f5f8]/50 px-4 py-3.5 text-sm text-secondary outline-none transition-all focus:border-[#25CA22] focus:bg-white focus:ring-1 focus:ring-[#25CA22]" />
+              <div className="flex items-start gap-4">
+                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-secondary/5 bg-white shadow-xs">
+                  <span className="ns-shape-41 text-lg text-[#7E57FD]" />
+                </div>
+                <div>
+                  <p className="mb-0.5 text-[15px] font-bold text-secondary">Where We Work</p>
+                  <p className="text-sm text-secondary/70">
+                    Serving clients across the US, UK, and Nigeria.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div className="rounded-[24px] border border-secondary/5 bg-white p-7 shadow-xs">
+              <p className="mb-5 text-xs font-bold uppercase tracking-wider text-secondary/60">
+                What happens next?
+              </p>
+
+              <div className="relative space-y-5 border-l-2 border-secondary/10 pl-6">
+                <div className="relative">
+                  <div className="absolute -left-[31px] top-1 h-3 w-3 rounded-full bg-[#25CA22]" />
+                  <p className="text-[14px] font-bold text-secondary">1. Free 30-Minute Call</p>
+                  <p className="mt-0.5 text-[13px] text-secondary/65">
+                    We listen to your goals and daily workflows.
+                  </p>
+                </div>
+                <div className="relative">
+                  <div className="absolute -left-[31px] top-1 h-3 w-3 rounded-full bg-[#7E57FD]" />
+                  <p className="text-[14px] font-bold text-secondary">2. Clear Plan</p>
+                  <p className="mt-0.5 text-[13px] text-secondary/65">
+                    We map out the simplest solution, timeline, and budget.
+                  </p>
+                </div>
+                <div className="relative">
+                  <div className="absolute -left-[31px] top-1 h-3 w-3 rounded-full bg-[#25CA22]" />
+                  <p className="text-[14px] font-bold text-secondary">3. Build &amp; Launch</p>
+                  <p className="mt-0.5 text-[13px] text-secondary/65">
+                    We build, test, and launch cleanly with your team.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Right Side: Form */}
+          <div className="lg:col-span-7">
+            <div className="rounded-[28px] border border-secondary/5 bg-white p-8 shadow-sm md:p-10">
+              {submitted ? (
+                <div className="py-12 text-center">
+                  <div className="mx-auto mb-5 flex h-14 w-14 items-center justify-center rounded-full bg-[#25CA22]/15 text-[#25CA22]">
+                    <svg
+                      className="h-7 w-7"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                      strokeWidth={2.5}>
+                      <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
+                    </svg>
+                  </div>
+                  <h3 className="mb-2 text-2xl font-bold text-secondary">Message Sent</h3>
+                  <p className="mx-auto mb-8 max-w-md text-secondary/70">
+                    Thank you for reaching out. Someone from our team will reply within 24 hours.
+                  </p>
+                  <button
+                    type="button"
+                    onClick={() => setSubmitted(false)}
+                    className="rounded-full border border-secondary/20 px-6 py-2.5 text-sm font-semibold text-secondary transition-colors hover:border-secondary/40">
+                    Send Another Message
+                  </button>
+                </div>
+              ) : (
+                <form onSubmit={handleSubmit} className="space-y-5">
+                  <div className="grid gap-5 md:grid-cols-2">
+                    <div className="space-y-1.5">
+                      <label className="ml-1 text-xs font-bold uppercase tracking-wider text-secondary/60">
+                        First Name *
+                      </label>
+                      <input
+                        type="text"
+                        required
+                        placeholder="Jane"
+                        className="w-full rounded-xl border border-secondary/10 bg-[#f4f5f8]/60 px-4 py-3 text-sm text-secondary outline-none transition-all focus:border-[#25CA22] focus:bg-white focus:ring-1 focus:ring-[#25CA22]"
+                      />
                     </div>
-                    <div className="space-y-2">
-                       <label className="text-xs font-bold uppercase tracking-wider text-secondary/60 ml-1">Last Name</label>
-                       <input type="text" placeholder="Doe" className="w-full rounded-xl border border-secondary/10 bg-[#f4f5f8]/50 px-4 py-3.5 text-sm text-secondary outline-none transition-all focus:border-[#25CA22] focus:bg-white focus:ring-1 focus:ring-[#25CA22]" />
+                    <div className="space-y-1.5">
+                      <label className="ml-1 text-xs font-bold uppercase tracking-wider text-secondary/60">
+                        Last Name *
+                      </label>
+                      <input
+                        type="text"
+                        required
+                        placeholder="Smith"
+                        className="w-full rounded-xl border border-secondary/10 bg-[#f4f5f8]/60 px-4 py-3 text-sm text-secondary outline-none transition-all focus:border-[#25CA22] focus:bg-white focus:ring-1 focus:ring-[#25CA22]"
+                      />
                     </div>
-                 </div>
+                  </div>
 
-                 <div className="space-y-2">
-                    <label className="text-xs font-bold uppercase tracking-wider text-secondary/60 ml-1">Work Email</label>
-                    <input type="email" placeholder="john@company.com" className="w-full rounded-xl border border-secondary/10 bg-[#f4f5f8]/50 px-4 py-3.5 text-sm text-secondary outline-none transition-all focus:border-[#25CA22] focus:bg-white focus:ring-1 focus:ring-[#25CA22]" />
-                 </div>
+                  <div className="grid gap-5 md:grid-cols-2">
+                    <div className="space-y-1.5">
+                      <label className="ml-1 text-xs font-bold uppercase tracking-wider text-secondary/60">
+                        Work Email *
+                      </label>
+                      <input
+                        type="email"
+                        required
+                        placeholder="jane@company.com"
+                        className="w-full rounded-xl border border-secondary/10 bg-[#f4f5f8]/60 px-4 py-3 text-sm text-secondary outline-none transition-all focus:border-[#25CA22] focus:bg-white focus:ring-1 focus:ring-[#25CA22]"
+                      />
+                    </div>
 
-                 <div className="space-y-2">
-                    <label className="text-xs font-bold uppercase tracking-wider text-secondary/60 ml-1">Company</label>
-                    <input type="text" placeholder="Company Name" className="w-full rounded-xl border border-secondary/10 bg-[#f4f5f8]/50 px-4 py-3.5 text-sm text-secondary outline-none transition-all focus:border-[#25CA22] focus:bg-white focus:ring-1 focus:ring-[#25CA22]" />
-                 </div>
-                 
-                 <div className="space-y-2">
-                    <label className="text-xs font-bold uppercase tracking-wider text-secondary/60 ml-1">How can we help?</label>
-                    <textarea rows={5} placeholder="Tell us about your project or business challenge..." className="w-full rounded-xl border border-secondary/10 bg-[#f4f5f8]/50 px-4 py-3.5 text-sm text-secondary outline-none transition-all focus:border-[#25CA22] focus:bg-white focus:ring-1 focus:ring-[#25CA22] resize-none"></textarea>
-                 </div>
+                    <div className="space-y-1.5">
+                      <label className="ml-1 text-xs font-bold uppercase tracking-wider text-secondary/60">
+                        Company
+                      </label>
+                      <input
+                        type="text"
+                        placeholder="Company Name"
+                        className="w-full rounded-xl border border-secondary/10 bg-[#f4f5f8]/60 px-4 py-3 text-sm text-secondary outline-none transition-all focus:border-[#25CA22] focus:bg-white focus:ring-1 focus:ring-[#25CA22]"
+                      />
+                    </div>
+                  </div>
 
-                 <button type="submit" className="w-full group relative inline-flex items-center justify-center gap-3 overflow-hidden rounded-xl bg-secondary px-8 py-4 text-[15px] font-bold text-white transition-all hover:bg-black hover:shadow-[0_15px_30px_rgba(6,18,37,0.2)] mt-2">
-                    <span className="relative z-10">Send Message</span>
-                 </button>
-              </form>
-           </div>
+                  <div className="space-y-1.5">
+                    <label className="ml-1 text-xs font-bold uppercase tracking-wider text-secondary/60">
+                      What can we help with?
+                    </label>
+                    <select
+                      defaultValue=""
+                      className="w-full rounded-xl border border-secondary/10 bg-[#f4f5f8]/60 px-4 py-3 text-sm text-secondary outline-none transition-all focus:border-[#25CA22] focus:bg-white focus:ring-1 focus:ring-[#25CA22]">
+                      <option value="">Select a topic (optional)</option>
+                      <option value="strategy">AI Strategy &amp; Roadmap</option>
+                      <option value="software">AI Software &amp; Automation</option>
+                      <option value="data">Data Engineering &amp; Analytics</option>
+                      <option value="engineer">Dedicated AI Engineers</option>
+                      <option value="training">AI Training for Teams</option>
+                      <option value="other">Something Else / Not Sure Yet</option>
+                    </select>
+                  </div>
+
+                  <div className="space-y-1.5">
+                    <label className="ml-1 text-xs font-bold uppercase tracking-wider text-secondary/60">
+                      Tell us about your goals *
+                    </label>
+                    <textarea
+                      rows={4}
+                      required
+                      placeholder="What are you looking to automate, build, or explore with AI?"
+                      className="w-full resize-none rounded-xl border border-secondary/10 bg-[#f4f5f8]/60 px-4 py-3 text-sm text-secondary outline-none transition-all focus:border-[#25CA22] focus:bg-white focus:ring-1 focus:ring-[#25CA22]"
+                    />
+                  </div>
+
+                  <button
+                    type="submit"
+                    className="mt-2 inline-flex w-full cursor-pointer items-center justify-center rounded-xl bg-[#25CA22] px-8 py-4 text-[15px] font-bold text-[#061225] transition-colors hover:bg-secondary hover:text-white">
+                    Send Message
+                  </button>
+                </form>
+              )}
+            </div>
+          </div>
         </div>
-
       </div>
-    </div>
-  </section>
-);
+    </section>
+  );
+};
 
 const ContactPageContent = () => {
   return (
     <div className="bg-white">
       <HeroSection />
       <ContactSection />
-      <div className="h-12 w-full bg-white" />
     </div>
   );
 };

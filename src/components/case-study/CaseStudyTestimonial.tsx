@@ -26,7 +26,7 @@ const CaseStudyTestimonial = ({ userReview }: { userReview: ICaseStudy['userRevi
           {/* testimonial card  */}
           <RevealAnimation delay={0.3}>
             <div className="bg-secondary dark:bg-background-6 p-8 rounded-[20px] space-y-6 max-w-[950px]">
-              <figure className="size-14 rounded-full overflow-hidden bg-(image:--color-gradient-7)">
+              <figure className="size-14 rounded-full overflow-hidden bg-[#83E7EE]">
                 <Image
                   src={userReview.userImage}
                   className="size-full object-cover"

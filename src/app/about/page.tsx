@@ -1,5 +1,4 @@
 import AboutHero from '@/components/about/AboutHero';
-import Capabilities from '@/components/about/Capabilities';
 import MissionVision from '@/components/about/MissionVision';
 import OurStory from '@/components/about/OurStory';
 import Values from '@/components/about/Values';
@@ -12,7 +11,7 @@ import { Metadata } from 'next';
 export const metadata: Metadata = {
   ...defaultMetadata,
   title: 'About Us | RockScale - AI Solutions & Engineering',
-  description: 'Learn about RockScale, an AI Solutions, Data Engineering and Cloud Infrastructure consulting company.',
+  description: 'Learn about RockScale, an AI consulting and software engineering company helping businesses build practical AI tools.',
 };
 
 const page = () => {
@@ -22,7 +21,6 @@ const page = () => {
       <OurStory />
       <MissionVision />
       <Values />
-      <Capabilities />
       <WhyChooseUs />
       <GlobalPresenceClient />
       <Faq />

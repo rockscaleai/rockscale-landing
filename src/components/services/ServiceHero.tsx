@@ -15,13 +15,7 @@ const ServiceHero = () => {
       <div className="absolute left-0 top-0 z-0 h-full w-full opacity-30">
         <svg className="absolute left-[-10%] top-[-20%] h-[150%] w-[120%]" viewBox="0 0 100 100" preserveAspectRatio="none">
           <path d="M0,100 C30,70 70,30 100,0 L100,100 Z" fill="url(#grad)" opacity="0.05" />
-          <path d="M0,0 C30,40 70,80 100,100 L0,100 Z" fill="url(#grad)" opacity="0.02" />
-          <defs>
-            <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stopColor="#7E57FD" />
-              <stop offset="100%" stopColor="#25CA22" />
-            </linearGradient>
-          </defs>
+          <path d="M0,0 C30,40 70,80 100,100 L0,100 Z" fill="#25CA22" opacity="0.03" />
         </svg>
       </div>
 

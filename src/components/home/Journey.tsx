@@ -12,38 +12,44 @@ if (typeof window !== 'undefined') {
 const steps = [
   {
     id: '01',
-    title: 'Discovery & Audit',
-    description: 'We audit your existing systems, data assets, and business workflows to identify where AI can create the most meaningful impact and ROI.',
+    timeframe: 'Weeks 1–2',
+    title: 'Understand Your Business',
+    description: 'We look at your daily workflows and data to find where AI will save the most time and bring real value.',
     color: '#7E57FD',
   },
   {
     id: '02',
-    title: 'Strategy & Roadmap',
-    description: 'We design a tailored enterprise AI roadmap — selecting the right models, tools, compliance frameworks, and architecture for your exact business context.',
+    timeframe: 'Weeks 2–3',
+    title: 'Create a Clear Plan',
+    description: 'We map out the right tools, budget, and timeline so you know exactly what we are building and why.',
     color: '#25CA22',
   },
   {
     id: '03',
-    title: 'Data Foundation',
-    description: 'We build the robust data infrastructure your AI needs: secure pipelines, ELT architectures, data warehouses, and rigorous governance frameworks.',
+    timeframe: 'Weeks 3–5',
+    title: 'Get Your Data Ready',
+    description: 'We organize and connect your existing files and systems so your AI tools have clean, accurate information.',
     color: '#7E57FD',
   },
   {
     id: '04',
-    title: 'AI Development',
-    description: 'Our engineers build custom LLM applications, autonomous agents, document intelligence pipelines, and predictive models tailored to your operations.',
+    timeframe: 'Weeks 5–8',
+    title: 'Build & Test Your AI Tools',
+    description: 'We build your custom AI assistants and automations, testing them carefully to make sure they are reliable.',
     color: '#25CA22',
   },
   {
     id: '05',
-    title: 'Deployment & MLOps',
-    description: 'We deploy your intelligent systems into secure, cloud-native environments with full MLOps pipelines, performance monitoring, and rollback safety.',
+    timeframe: 'Weeks 8–10',
+    title: 'Launch Safely',
+    description: 'We launch everything into your own secure environment so your team can start using it right away.',
     color: '#7E57FD',
   },
   {
     id: '06',
-    title: 'Optimization & Scale',
-    description: 'We continuously monitor model performance, data drift, infrastructure costs, and business outcomes to drive ongoing improvement and scale.',
+    timeframe: 'Ongoing',
+    title: 'Improve & Train Your Team',
+    description: 'We keep monitoring performance and costs while training your team to run and grow the tools with confidence.',
     color: '#25CA22',
   },
 ];
@@ -71,28 +77,23 @@ const Journey = () => {
   );
 
   return (
-    <section className="relative overflow-hidden bg-[#f4f5f8] py-24 md:py-32 lg:py-40" aria-label="AI Transformation Journey">
+    <section className="relative overflow-hidden bg-[#f4f5f8] py-16 md:py-20 lg:py-24" aria-label="AI Transformation Journey">
       
       {/* ── Background Noise ── */}
       <div className="absolute inset-0 z-0 bg-[url('/images/noise.png')] opacity-[0.03] mix-blend-multiply" />
 
       <div className="main-container relative z-10" ref={containerRef}>
         {/* Header */}
-        <div className="mx-auto mb-20 max-w-[800px] text-center md:mb-28">
-          <RevealAnimation delay={0.1}>
-            <div className="mb-6">
-              <span className="badge badge-green-v2">Our Process</span>
-            </div>
-          </RevealAnimation>
+        <div className="mx-auto mb-12 max-w-[800px] text-center md:mb-16">
           <div className="space-y-6">
             <RevealAnimation delay={0.2}>
               <h2 className="text-4xl font-medium tracking-tight text-secondary md:text-5xl lg:text-[56px] lg:leading-[1.1]">
-                Your AI Transformation Journey
+                How we bring AI into your business
               </h2>
             </RevealAnimation>
             <RevealAnimation delay={0.3}>
               <p className="mx-auto max-w-[650px] text-lg leading-relaxed text-secondary/70">
-                A structured, enterprise-grade engineering process — from initial technical discovery to secure deployment and continuous optimization. We partner with you at every stage.
+                A simple, clear process—from understanding your goals to launching working AI tools and training your team.
               </p>
             </RevealAnimation>
           </div>
@@ -107,10 +108,10 @@ const Journey = () => {
           {/* Animated Fill Line */}
           <div 
             ref={lineRef}
-            className="absolute left-[39px] top-[10px] bottom-[20px] hidden w-[2px] bg-gradient-to-b from-[#7E57FD] via-[#25CA22] to-[#7E57FD] md:block origin-top scale-y-0" 
+            className="absolute left-[39px] top-[10px] bottom-[20px] hidden w-[2px] bg-[#25CA22] md:block origin-top scale-y-0" 
           />
 
-          <div className="space-y-6 md:space-y-10">
+          <div className="space-y-5 md:space-y-6">
             {steps.map((step, index) => {
               const isGreen = step.color === '#25CA22';
               const textHighlight = isGreen ? 'text-[#25CA22]' : 'text-[#7E57FD]';
@@ -138,10 +139,13 @@ const Journey = () => {
 
                     {/* Content Card */}
                     <div className={`flex-grow rounded-[24px] border border-transparent bg-white p-8 shadow-[0_4px_20px_rgba(0,0,0,0.03)] transition-all duration-500 ease-out md:p-10 ${borderHighlight} ${shadowHighlight} hover:-translate-y-1`}>
-                      <div className="mb-4 flex items-center gap-4">
+                      <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
                         <h3 className="text-2xl font-semibold tracking-tight text-secondary md:text-[26px]">
                           {step.title}
                         </h3>
+                        <span className={`rounded-full bg-[#f4f5f8] px-3 py-1 text-xs font-semibold tracking-wide ${textHighlight}`}>
+                          {step.timeframe}
+                        </span>
                       </div>
                       <p className="text-[17px] leading-relaxed text-secondary/70">
                         {step.description}

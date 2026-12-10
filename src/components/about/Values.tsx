@@ -30,7 +30,7 @@ const values = [
       </svg>
     ),
     title: 'Engineering Excellence',
-    description: 'We believe in scalable, secure, and maintainable enterprise-grade architecture from day one.',
+    description: 'We build clean, reliable, and secure systems designed to grow with your business from day one.',
   },
   {
     id: 4,
@@ -67,22 +67,19 @@ const values = [
 const Values = () => {
   return (
     <section
-      className="relative overflow-hidden bg-background-3 py-20 md:py-28 lg:py-32"
+      className="relative overflow-hidden bg-background-3 py-14 md:py-20"
       aria-labelledby="values-heading"
     >
       <div className="main-container relative z-10">
-        <div className="mx-auto mb-16 max-w-[800px] space-y-5 text-center md:mb-20">
-          <RevealAnimation delay={0.1}>
-            <span className="badge badge-green-v2">Our Values</span>
-          </RevealAnimation>
+        <div className="mx-auto mb-12 max-w-[760px] space-y-4 text-center md:mb-14">
           <RevealAnimation delay={0.2}>
-            <h2 id="values-heading" className="text-4xl font-medium tracking-tight text-secondary md:text-5xl lg:text-[52px]">
-              The principles shaping how we think, build, and partner
+            <h2 id="values-heading" className="text-4xl font-medium tracking-tight text-secondary md:text-5xl">
+              How we think, build, and partner
             </h2>
           </RevealAnimation>
           <RevealAnimation delay={0.3}>
-            <p className="mx-auto max-w-[620px] text-lg leading-relaxed text-secondary/70">
-              These are the core standards we bring to every architecture decision, every line of code, and every client relationship.
+            <p className="mx-auto max-w-[600px] text-lg leading-relaxed text-secondary/70">
+              The core standards we bring to every project and client relationship.
             </p>
           </RevealAnimation>
         </div>

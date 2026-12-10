@@ -1,9 +1,6 @@
 import homeIcon from '@public/images/icons/home.svg';
 import mailIcon from '@public/images/icons/mail-open.svg';
 import phoneIcon from '@public/images/icons/phone-right.svg';
-import gradientThree from '@public/images/ns-img-498.png';
-import gradientTwo from '@public/images/ns-img-509.png';
-import gradientOne from '@public/images/ns-img-510.png';
 import Image from 'next/image';
 import Link from 'next/link';
 import RevealAnimation from '../animation/RevealAnimation';
@@ -14,8 +11,6 @@ const contactInfoItems = [
     icon: homeIcon,
     title: 'Our Address',
     content: '2464 Royal Ln. Mesa, New Jersey 45463',
-    gradient: gradientOne,
-    gradientClass: 'top-[-187px] left-[174px] -rotate-[78deg]',
   },
   {
     id: 2,
@@ -23,8 +18,6 @@ const contactInfoItems = [
     title: 'Email Us',
     content: 'hello@nextsaaS.com',
     link: 'mailto:hello@nextsaaS.com',
-    gradient: gradientTwo,
-    gradientClass: 'top-[-206px] left-[-36px] rotate-[62deg]',
   },
   {
     id: 3,
@@ -32,8 +25,6 @@ const contactInfoItems = [
     title: 'Call Us',
     content: '+391 (0)35 2568 4593',
     link: 'tel:+391035256845933',
-    gradient: gradientThree,
-    gradientClass: 'top-[-184px] left-[-185px]',
   },
 ];
 
@@ -62,11 +53,6 @@ const ContactInfo = () => {
               {contactInfoItems.map((item) => (
                 <RevealAnimation key={item.id} delay={0.4}>
                   <div className="bg-secondary dark:bg-background-6 relative w-full space-y-6 overflow-hidden rounded-[20px] p-11 text-center md:max-w-[371px]">
-                    {/* bg overlay  */}
-                    <figure
-                      className={`pointer-events-none absolute size-[350px] overflow-hidden select-none ${item.gradientClass}`}>
-                      <Image src={item.gradient} alt="Decorative gradient overlay" className="size-full object-cover" />
-                    </figure>
                     <figure className="mx-auto size-10 overflow-hidden">
                       <Image src={item.icon} alt={`${item.title} icon`} className="size-full object-cover" />
                     </figure>

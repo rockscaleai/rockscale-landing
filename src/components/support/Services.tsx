@@ -1,7 +1,3 @@
-import gradient16 from '@public/images/ns-img-495.png';
-import gradient3 from '@public/images/ns-img-508.png';
-import gradient27 from '@public/images/ns-img-515.png';
-import Image from 'next/image';
 import RevealAnimation from '../animation/RevealAnimation';
 import LinkButton from '../ui/button/LinkButton';
 
@@ -29,10 +25,6 @@ const Services = () => {
           <RevealAnimation delay={0.4}>
             <div className="col-span-12 md:col-span-4">
               <div className="bg-background-2 dark:bg-background-6 relative z-10 space-y-6 overflow-hidden rounded-[20px] px-6 py-8">
-                {/* bg gradient */}
-                <figure className="pointer-events-none absolute -top-[66%] -left-[60%] -z-10 size-[410px] rotate-[304deg] select-none">
-                  <Image src={gradient3} className="size-full object-contain" alt="gradient-16" />
-                </figure>
                 <div>
                   <div className="flex items-center justify-center">
                     <span className="ns-shape-9 text-secondary dark:text-accent text-[52px]"> </span>
@@ -58,9 +50,6 @@ const Services = () => {
           <RevealAnimation delay={0.5}>
             <div className="col-span-12 md:col-span-4">
               <div className="bg-background-2 dark:bg-background-6 relative z-10 space-y-6 overflow-hidden rounded-[20px] px-6 py-8">
-                <figure className="pointer-events-none absolute -top-[74%] -right-[70%] -z-10 size-[410px] rotate-[175deg] select-none">
-                  <Image src={gradient27} className="size-full object-contain" alt="gradient-16" />
-                </figure>
                 <div>
                   <div className="flex items-center justify-center">
                     <span className="ns-shape-3 text-secondary dark:text-accent text-[52px]"> </span>
@@ -86,9 +75,6 @@ const Services = () => {
           <RevealAnimation delay={0.6}>
             <div className="col-span-12 md:col-span-4">
               <div className="bg-background-2 dark:bg-background-6 relative z-10 space-y-6 overflow-hidden rounded-[20px] px-6 py-8">
-                <figure className="pointer-events-none absolute -top-[74%] -right-[35%] -z-10 size-[410px] rotate-[175deg] select-none">
-                  <Image src={gradient16} className="size-full object-contain" alt="gradient-16" />
-                </figure>
                 <div>
                   <div className="flex items-center justify-center">
                     <span className="ns-shape-12 text-secondary dark:text-accent text-[52px]"> </span>

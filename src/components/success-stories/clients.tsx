@@ -141,16 +141,6 @@ const Clients = () => {
             </Marquee>
           </div>
         </RevealAnimation>
-        {/* left gradient */}
-        <div
-          className="dark:from-secondary absolute bottom-[0%] left-0 h-[80px] w-[80px] bg-gradient-to-r from-white to-transparent md:w-[150px] 2xl:w-[455px]"
-          aria-hidden="true"
-        />
-        {/* right gradient */}
-        <div
-          className="dark:to-secondary absolute right-0 bottom-[0%] h-[80px] w-[80px] rotate-180 bg-gradient-to-l from-transparent to-white md:w-[150px] 2xl:w-[455px]"
-          aria-hidden="true"
-        />
       </div>
     </section>
   );

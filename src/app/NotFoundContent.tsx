@@ -24,7 +24,7 @@ const NotFoundContent = () => {
         
         <RevealAnimation delay={0.3}>
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
-            System Error: <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#25CA22] to-[#7E57FD]">Page Not Found</span>
+            System Error: <span className="text-[#25CA22]">Page Not Found</span>
           </h2>
         </RevealAnimation>
         

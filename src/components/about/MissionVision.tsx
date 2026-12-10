@@ -4,13 +4,13 @@ import RevealAnimation from '../animation/RevealAnimation';
 const MissionVision = () => {
   return (
     <section
-      className="relative overflow-hidden py-32 md:py-40 lg:py-48 my-16 rounded-[40px] mx-4 md:mx-10"
+      className="relative overflow-hidden py-20 md:py-24 lg:py-28 my-8 rounded-[32px] mx-4 md:mx-10"
       aria-labelledby="mission-vision-heading"
     >
       {/* Background Image with Fixed/Parallax attachment and Dark Overlay */}
       <div 
         className="absolute inset-0 z-0 bg-cover bg-center bg-fixed"
-        style={{ backgroundImage: 'url(/images/rockscale-ai-team-new.jpg)' }}
+        style={{ backgroundImage: 'url(/images/rockscale-about-hero-bg.jpg)' }}
       >
         {/* Dark overlay to make text readable */}
         <div className="absolute inset-0 bg-[#061225]/85" />
@@ -18,13 +18,10 @@ const MissionVision = () => {
 
       <div className="main-container relative z-10">
         {/* ── Section Header ── */}
-        <div className="mx-auto mb-16 max-w-[900px] space-y-5 text-center md:mb-24">
-          <RevealAnimation delay={0.1}>
-            <span className="text-[11px] font-bold tracking-widest text-white/50 uppercase">Global Reach</span>
-          </RevealAnimation>
+        <div className="mx-auto mb-12 max-w-[820px] text-center md:mb-16">
           <RevealAnimation delay={0.2}>
-            <h2 id="mission-vision-heading" className="text-4xl font-bold tracking-tight text-white md:text-5xl lg:text-6xl">
-              The ambition behind every RockScale engagement
+            <h2 id="mission-vision-heading" className="text-4xl font-bold tracking-tight text-white md:text-5xl">
+              Our Mission &amp; Vision
             </h2>
           </RevealAnimation>
         </div>

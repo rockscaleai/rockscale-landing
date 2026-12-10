@@ -17,7 +17,6 @@ const AIStrategyRoadmapHero = () => {
       
       {/* ── Background & Texture ── */}
       <div className="absolute inset-0 bg-[url('/images/noise.png')] opacity-[0.03] mix-blend-overlay -z-20" />
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(126,87,253,0.15),transparent_40%),radial-gradient(circle_at_bottom,rgba(37,202,34,0.1),transparent_50%)] -z-10" />
 
       {/* ── Ambient Glow Orbs ── */}
       <div className="pointer-events-none absolute top-[20%] left-0 h-[500px] w-[500px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#7E57FD]/20 blur-[150px] -z-10" />

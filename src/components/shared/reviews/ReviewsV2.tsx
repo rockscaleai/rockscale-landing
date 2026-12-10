@@ -9,13 +9,13 @@ import { Autoplay } from 'swiper/modules';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import GradientOverlay from './GradientOverlay';
 
-const GRADIENTS = [
-  'bg-linear-[156deg,_#FFF_32.92%,_#FFB9A2_91%]',
-  'bg-linear-[156deg,_#FFF_32.92%,_#83E7EE_91%]',
-  'bg-linear-[156deg,_#FFF_32.92%,_#C6F56F_91%]',
-  'bg-linear-[156deg,_#FFF_32.92%,_#FFD6A5_91%]',
+const AVATAR_COLORS = [
+  'bg-[#FFB9A2]',
+  'bg-[#83E7EE]',
+  'bg-[#C6F56F]',
+  'bg-[#FFD6A5]',
 ];
-const pickGradient = (i: number) => GRADIENTS[i % GRADIENTS.length];
+const pickAvatarColor = (i: number) => AVATAR_COLORS[i % AVATAR_COLORS.length];
 
 type Review = {
   id?: string | number;
@@ -65,7 +65,7 @@ const ReviewsV2 = () => {
                 className="swiper reviews-swiper">
                 <div className="swiper-wrapper">
                   {reviews.map((review: Review, i: number) => {
-                    const figureBg = pickGradient(i);
+                    const figureBg = pickAvatarColor(i);
 
                     return (
                       <SwiperSlide className="swiper-slide" key={review.id ?? `${review.name}-${i}`}>

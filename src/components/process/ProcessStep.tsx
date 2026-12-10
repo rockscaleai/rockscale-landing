@@ -97,24 +97,10 @@ const ProcessStep = () => {
                       fill="none">
                       <path
                         d="M1 1L0.99999 221"
-                        stroke="url(#paint0_linear_1182_24963_step1)"
+                        stroke="#7E57FD"
                         strokeWidth={2}
                         strokeLinecap="round"
                       />
-                      <defs>
-                        <linearGradient
-                          id="paint0_linear_1182_24963_step1"
-                          x1="0.5"
-                          y1={1}
-                          x2="0.49999"
-                          y2={221}
-                          gradientUnits="userSpaceOnUse">
-                          <stop offset={0} stopColor="#64D9FD" />
-                          <stop offset="0.25" stopColor="#7E57FD" />
-                          <stop offset="0.5" stopColor="white" />
-                          <stop offset={1} stopColor="#B04BFD" />
-                        </linearGradient>
-                      </defs>
                     </svg>
                   </div>
                 </div>
@@ -148,24 +134,10 @@ const ProcessStep = () => {
                       fill="none">
                       <path
                         d="M1 1L0.99999 221"
-                        stroke="url(#paint0_linear_1182_24963_step2)"
+                        stroke="#7E57FD"
                         strokeWidth={2}
                         strokeLinecap="round"
                       />
-                      <defs>
-                        <linearGradient
-                          id="paint0_linear_1182_24963_step2"
-                          x1="0.5"
-                          y1={1}
-                          x2="0.49999"
-                          y2={221}
-                          gradientUnits="userSpaceOnUse">
-                          <stop offset={0} stopColor="#64D9FD" />
-                          <stop offset="0.25" stopColor="#7E57FD" />
-                          <stop offset="0.5" stopColor="white" />
-                          <stop offset={1} stopColor="#B04BFD" />
-                        </linearGradient>
-                      </defs>
                     </svg>
                   </div>
                 </div>
@@ -201,24 +173,10 @@ const ProcessStep = () => {
                       fill="none">
                       <path
                         d="M1 1L0.99999 221"
-                        stroke="url(#paint0_linear_1182_24963_step3)"
+                        stroke="#7E57FD"
                         strokeWidth={2}
                         strokeLinecap="round"
                       />
-                      <defs>
-                        <linearGradient
-                          id="paint0_linear_1182_24963_step3"
-                          x1="0.5"
-                          y1={1}
-                          x2="0.49999"
-                          y2={221}
-                          gradientUnits="userSpaceOnUse">
-                          <stop offset={0} stopColor="#64D9FD" />
-                          <stop offset="0.25" stopColor="#7E57FD" />
-                          <stop offset="0.5" stopColor="white" />
-                          <stop offset={1} stopColor="#B04BFD" />
-                        </linearGradient>
-                      </defs>
                     </svg>
                   </div>
                 </div>
@@ -254,24 +212,10 @@ const ProcessStep = () => {
                       fill="none">
                       <path
                         d="M1 1L0.99999 221"
-                        stroke="url(#paint0_linear_1182_24963_step4)"
+                        stroke="#7E57FD"
                         strokeWidth={2}
                         strokeLinecap="round"
                       />
-                      <defs>
-                        <linearGradient
-                          id="paint0_linear_1182_24963_step4"
-                          x1="0.5"
-                          y1={1}
-                          x2="0.49999"
-                          y2={221}
-                          gradientUnits="userSpaceOnUse">
-                          <stop offset={0} stopColor="#64D9FD" />
-                          <stop offset="0.25" stopColor="#7E57FD" />
-                          <stop offset="0.5" stopColor="white" />
-                          <stop offset={1} stopColor="#B04BFD" />
-                        </linearGradient>
-                      </defs>
                     </svg>
                   </div>
                 </div>

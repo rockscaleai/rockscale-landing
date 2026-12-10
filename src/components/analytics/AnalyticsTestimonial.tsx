@@ -24,7 +24,7 @@ const AnalyticsTestimonial = () => {
                 <Image
                   src={avatar5}
                   alt="author"
-                  className="inline-block size-14 rounded-full bg-linear-[156deg,#ffffff_0%,#83E7EE_100%]"
+                  className="inline-block size-14 rounded-full bg-[#83E7EE]"
                 />
               </figure>
             </RevealAnimation>

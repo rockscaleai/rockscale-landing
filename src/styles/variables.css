@@ -47,18 +47,18 @@ All the varaiables are added here
   --color-ns-cyan-light: #cdf5f8;
   --color-ns-yellow-light: #fdf7bc;
 
-  --color-gradient-1: linear-gradient(135deg, #a585ff 0%, #ffc2ad 100%);
-  --color-gradient-2: linear-gradient(135deg, #f9eb57 0%, #f99988 100%);
-  --color-gradient-3: linear-gradient(135deg, #83e7ee 0%, #f9eb57 100%);
-  --color-gradient-4: linear-gradient(135deg, #864ffe 0%, #23eed6 100%);
-  --color-gradient-5: linear-gradient(165deg, rgba(255, 255, 255, 0.5) 0.51%, rgba(255, 255, 255, 0) 64.43%);
-  --color-gradient-6: linear-gradient(#83e7ee 0%, #25CA22 100%);
-  --color-gradient-7: linear-gradient(#ffffff 0%, #83e7ee 100%);
-  --color-gradient-8: linear-gradient(156deg, #ffffff 32.92%, #a585ff 91%);
-  --color-gradient-9: linear-gradient(156deg, #dfb0ff 32.92%, #fdbedc 91%);
-  --color-gradient-10: linear-gradient(135deg, #83e7ee 0%, #25CA22 100%);
-  --color-gradient-11: linear-gradient(179deg, rgba(255, 255, 255, 0) 0.68%, #fff 79.47%);
-  --color-gradient-12: radial-gradient(73.01% 80.77% at 19.23% 47.79%, #83e7ee 0%, rgba(134, 79, 254, 0) 100%);
+  --color-gradient-1: #a585ff;
+  --color-gradient-2: #f9eb57;
+  --color-gradient-3: #83e7ee;
+  --color-gradient-4: #864ffe;
+  --color-gradient-5: rgba(255, 255, 255, 0.15);
+  --color-gradient-6: #25CA22;
+  --color-gradient-7: #83e7ee;
+  --color-gradient-8: #a585ff;
+  --color-gradient-9: #dfb0ff;
+  --color-gradient-10: #25CA22;
+  --color-gradient-11: #ffffff;
+  --color-gradient-12: #83e7ee;
 
   /* =============== TYPOGRAPHY =============== */
   --text-heading-1: 4.25rem;

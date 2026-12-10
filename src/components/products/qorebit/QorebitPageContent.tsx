@@ -17,10 +17,9 @@ const HeroSection = () => (
     <div className="absolute top-1/2 left-0 -z-10 h-[600px] w-[600px] -translate-y-1/2 -translate-x-1/2 rounded-full bg-[#25CA22]/15 blur-[120px]" />
     
     <div className="main-container relative z-10 text-center">
-      <span className="badge badge-green-v2 mb-6 inline-block">AI Infrastructure Platform</span>
       <h1 className="mx-auto max-w-4xl text-5xl font-medium tracking-tight text-white md:text-6xl lg:text-[72px] lg:leading-[1.05]">
         The Unified API for <br className="hidden md:block"/>
-        <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#25CA22] to-[#7E57FD]">Frontier Intelligence</span>
+        <span className="text-[#25CA22]">Frontier Intelligence</span>
       </h1>
       <p className="mx-auto mt-8 max-w-2xl text-xl leading-relaxed text-white/70">
         Access OpenAI, Anthropic, Google, and open-source models through a single, compliant gateway. Featuring workspace management, model routing, and unified billing.
@@ -51,7 +50,6 @@ const PlatformFeaturesSection = () => (
     <div className="main-container">
       <div className="mb-16 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
         <div className="max-w-3xl">
-          <span className="badge badge-green-v2 mb-6 inline-block">Core Capabilities</span>
           <h2 className={sectionTitleClass}>Control the Chaos</h2>
         </div>
         <p className={`${sectionTextClass} max-w-xl pb-2`}>
@@ -92,7 +90,6 @@ const DeveloperExperienceSection = () => (
     <div className="main-container relative z-10">
       <div className="grid gap-16 lg:grid-cols-2 lg:items-center">
         <div>
-          <span className="badge badge-green-v2 mb-6 inline-block">Developer Experience</span>
           <h2 className="text-4xl font-medium tracking-tight text-white md:text-5xl lg:text-[56px] lg:leading-[1.1]">
             Change One Line <br className="hidden lg:block"/> of Code
           </h2>
@@ -147,12 +144,9 @@ const DeveloperExperienceSection = () => (
 
 const FinalCTASection = () => (
   <section className="relative overflow-hidden bg-white py-24 md:py-32 border-t border-secondary/5">
-    <div className="absolute left-1/2 top-1/2 -z-10 h-[600px] w-[1000px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-gradient-to-r from-[#25CA22]/10 to-[#7E57FD]/10 blur-[100px]" />
-    
     <div className="main-container relative z-10">
       <div className="mx-auto max-w-4xl rounded-[48px] border border-secondary/5 bg-white/60 p-10 text-center shadow-[0_20px_80px_rgba(6,18,37,0.06)] backdrop-blur-2xl md:p-20">
         
-        <span className="badge badge-green-v2 mb-6 inline-block">Experience Qorebit</span>
         <h2 className="text-4xl font-medium tracking-tight text-secondary md:text-5xl lg:text-[64px] lg:leading-[1.1]">
           Scale Your AI <br className="hidden md:block" />
           <span className="text-secondary/40">Infrastructure</span>

@@ -5,7 +5,6 @@ import Navbar from '@/components/shared/navbar/Navbar';
 import { interTight } from '@/utils/font';
 import { generateMetadata } from '@/utils/generateMetaData';
 import { Metadata } from 'next';
-import Script from 'next/script';
 import { ReactNode, Suspense } from 'react';
 import './globals.css';
 
@@ -21,15 +20,6 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <body className={`${interTight.variable} antialiased`} suppressHydrationWarning>
-        <Script id="qorebit-config" strategy="beforeInteractive">
-          {`
-            window.QorebitConfig = {
-              widgetId: "qrb_widget_658f91568eb9d715cd81bb322cf6e72d"
-            };
-          `}
-        </Script>
-        <Script src="https://qorebit-widget.vercel.app/widget.js" strategy="afterInteractive" />
-        
         <ThemeProvider attribute="class" defaultTheme="light" forcedTheme="light" disableTransitionOnChange>
           <Suspense>
             <SmoothScrollProvider>

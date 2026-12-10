@@ -1,6 +1,4 @@
 'use client';
-import gradient4 from '@public/images/ns-img-496.png';
-import Image from 'next/image';
 import Link from 'next/link';
 import RevealAnimation from '../animation/RevealAnimation';
 
@@ -66,9 +64,6 @@ const EngagementModels = () => {
           {/* Model 2: Fixed Scope (Featured) */}
           <RevealAnimation delay={0.4}>
             <div className="bg-secondary relative flex h-full flex-col overflow-hidden rounded-[20px] p-8 xl:p-10 border border-secondary dark:border-background-5">
-              <div className="absolute -top-28 -right-20 z-0 h-full w-full opacity-60">
-                <Image src={gradient4} alt="background gradient" priority />
-              </div>
               <div className="relative z-10 mb-8">
                 <p className="text-tagline-1 mb-2 font-medium text-ns-green">Most Popular</p>
                 <h3 className="text-heading-5 mb-3 font-normal text-white">Fixed Scope Project</h3>

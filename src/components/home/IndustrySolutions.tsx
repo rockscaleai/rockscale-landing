@@ -6,8 +6,8 @@ const industries = [
   {
     id: '01',
     title: 'Financial Services',
-    description: 'Fraud detection, credit risk AI, intelligent automation for lending, trading, and compliance workflows.',
-    tags: ['Fraud Detection', 'Credit Risk', 'RegTech'],
+    description: 'Faster customer checks, fraud alerts, loan review support, and automated compliance paperwork.',
+    tags: ['Fraud Alerts', 'Loan Support', 'Compliance'],
     color: '#7E57FD',
     icon: (
       <svg className="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -18,8 +18,8 @@ const industries = [
   {
     id: '02',
     title: 'Healthcare',
-    description: 'Clinical decision support, medical document intelligence, patient data pipelines, and HIPAA-compliant AI systems.',
-    tags: ['Clinical AI', 'HIPAA', 'Doc Intelligence'],
+    description: 'Less paperwork for staff, faster insurance approvals, smart medical document search, and patient-safe AI.',
+    tags: ['Less Paperwork', 'Document Search', 'HIPAA Safe'],
     color: '#25CA22',
     icon: (
       <svg className="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -30,8 +30,8 @@ const industries = [
   {
     id: '03',
     title: 'Retail & E-Commerce',
-    description: 'AI-driven demand forecasting, dynamic pricing engines, personalized recommendations, and supply chain intelligence.',
-    tags: ['Forecasting', 'Personalization', 'Pricing AI'],
+    description: 'Smarter inventory planning, 24/7 customer support assistants, better pricing, and automated product catalogs.',
+    tags: ['Customer Support', 'Inventory Planning', 'Smart Pricing'],
     color: '#7E57FD',
     icon: (
       <svg className="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -42,8 +42,8 @@ const industries = [
   {
     id: '04',
     title: 'Logistics & Supply Chain',
-    description: 'Route optimization, real-time visibility platforms, predictive maintenance, and intelligent warehouse automation.',
-    tags: ['Route Optimization', 'Predictive Ops', 'Automation'],
+    description: 'Faster issue handling, smarter delivery routes, real-time shipment tracking, and warehouse automation.',
+    tags: ['Delivery Routes', 'Live Tracking', 'Warehouse Ops'],
     color: '#25CA22',
     icon: (
       <svg className="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -55,8 +55,8 @@ const industries = [
   {
     id: '05',
     title: 'Legal & Compliance',
-    description: 'Contract analysis, document extraction, regulatory monitoring, and AI-assisted due diligence pipelines.',
-    tags: ['Contract AI', 'Regulatory', 'Due Diligence'],
+    description: 'Faster contract reviews, key clause checks, policy tracking, and clear document summaries.',
+    tags: ['Contract Review', 'Document Summary', 'Policy Checks'],
     color: '#7E57FD',
     icon: (
       <svg className="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -67,12 +67,12 @@ const industries = [
   {
     id: '06',
     title: 'Manufacturing & Energy',
-    description: 'Predictive quality control, energy optimization AI, equipment failure forecasting, and operational analytics.',
-    tags: ['Quality Control', 'Energy AI', 'Predictive Ops'],
+    description: 'Spot quality issues early, assist field technicians on the job, cut energy waste, and prevent breakdowns.',
+    tags: ['Quality Checks', 'Field Assistants', 'Energy Savings'],
     color: '#25CA22',
     icon: (
       <svg className="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M13 10V3L4 14h7v7l9-11h-7z" />
       </svg>
     ),
   },
@@ -81,7 +81,7 @@ const industries = [
 const IndustrySolutions = () => {
   return (
     <section
-      className="relative overflow-hidden bg-[#061225] py-24 md:py-32 lg:py-40"
+      className="relative overflow-hidden bg-[#061225] py-16 md:py-20 lg:py-24"
       aria-labelledby="industries-heading"
     >
       {/* ── Background Glows ── */}
@@ -93,23 +93,16 @@ const IndustrySolutions = () => {
       <div className="main-container relative z-10">
         
         {/* Header */}
-        <div className="mx-auto mb-20 max-w-[800px] text-center md:mb-24">
-          <RevealAnimation delay={0.1}>
-            <div className="mb-6">
-              <span className="badge badge-green-v2">Industries</span>
-            </div>
-          </RevealAnimation>
-          
+        <div className="mx-auto mb-12 max-w-[800px] text-center md:mb-14">
           <RevealAnimation delay={0.2}>
             <h2 id="industries-heading" className="mb-6 text-4xl font-medium tracking-tight text-white md:text-5xl lg:text-[56px] lg:leading-[1.1]">
-              Built for complex, regulated industries
+              AI built for the way your industry works
             </h2>
           </RevealAnimation>
           
           <RevealAnimation delay={0.3}>
             <p className="mx-auto max-w-[680px] text-lg leading-relaxed text-white/70">
-              We engineer AI solutions for sectors where data quality, security, and compliance are
-              non-negotiable. Our deep domain expertise translates directly into measurable outcomes.
+              We build practical, secure AI tools for businesses across industries where accuracy and trust matter most.
             </p>
           </RevealAnimation>
         </div>
@@ -121,14 +114,14 @@ const IndustrySolutions = () => {
             const iconBg = isGreen ? 'bg-[#25CA22]/10 text-[#25CA22]' : 'bg-[#7E57FD]/10 text-[#7E57FD]';
             const tagBg = isGreen ? 'bg-[#25CA22]/5 text-[#25CA22] border-[#25CA22]/20' : 'bg-[#7E57FD]/5 text-[#7E57FD] border-[#7E57FD]/20';
             const hoverBorder = isGreen ? 'group-hover:border-[#25CA22]/30' : 'group-hover:border-[#7E57FD]/30';
-            const gradientLine = isGreen ? 'from-[#25CA22]' : 'from-[#7E57FD]';
+            const accentLine = isGreen ? 'bg-[#25CA22]' : 'bg-[#7E57FD]';
 
             return (
               <RevealAnimation key={industry.id} delay={0.2 + (index % 3) * 0.1}>
                 <div className={`group relative flex h-full flex-col overflow-hidden rounded-[24px] border border-white/5 bg-white/[0.02] p-8 transition-all duration-500 ease-out hover:-translate-y-2 hover:bg-white/[0.04] ${hoverBorder} hover:shadow-[0_20px_40px_rgba(0,0,0,0.4)]`}>
                   
-                  {/* Subtle top gradient accent */}
-                  <div className={`absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r ${gradientLine} to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100`} />
+                  {/* Subtle top accent */}
+                  <div className={`absolute top-0 left-0 right-0 h-[2px] ${accentLine} opacity-0 transition-opacity duration-500 group-hover:opacity-100`} />
                   
                   <div className="mb-8 flex items-start justify-between">
                     <div className={`flex h-14 w-14 items-center justify-center rounded-2xl ${iconBg} transition-transform duration-500 group-hover:scale-110 group-hover:-rotate-3`}>
@@ -163,8 +156,17 @@ const IndustrySolutions = () => {
           })}
         </div>
 
-        
-        
+        {/* Bottom CTA */}
+        <RevealAnimation delay={0.3}>
+          <div className="mt-10 text-center">
+            <LinkButton
+              href="/contact-us"
+              className="btn btn-md border border-white/20 bg-white/5 text-white transition-colors hover:border-[#25CA22] hover:bg-[#25CA22] hover:text-secondary"
+            >
+              Talk About Your Industry
+            </LinkButton>
+          </div>
+        </RevealAnimation>
       </div>
     </section>
   );

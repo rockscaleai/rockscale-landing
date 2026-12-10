@@ -23,9 +23,6 @@ const Testimonial = () => {
       {/* Review Cards */}
       <RevealAnimation delay={0.4}>
         <div className="relative">
-          <div className="from-background-2 dark:from-background-5 absolute top-0 left-0 z-40 h-full w-[15%] bg-gradient-to-r to-transparent md:w-[20%]" />
-          <div className="from-background-2 dark:from-background-5 absolute top-0 right-0 z-40 h-full w-[15%] bg-gradient-to-l to-transparent md:w-[20%]" />
-
           <Marquee autoFill pauseOnHover className="w-full overflow-hidden">
             <div className="flex items-center justify-center gap-8 py-4">
               {testimonials.map((testimonial, index) => (
@@ -42,7 +39,7 @@ const Testimonial = () => {
                       <figure className="flex items-center gap-3">
                         <Image
                           src={testimonial.avatar}
-                          className="size-11 rounded-full bg-linear-[156deg,#FFF_32.92%,#A585FF_91%] object-cover object-center"
+                          className="size-11 rounded-full bg-[#A585FF] object-cover object-center"
                           alt={`${testimonial.name}'s avatar`}
                           width={44}
                           height={44}
@@ -57,7 +54,6 @@ const Testimonial = () => {
 
                     {/* Back of Card */}
                     <div className="back bg-secondary dark:bg-background-6 absolute top-0 left-0 flex h-full min-h-[245px] w-full max-w-[340px] min-w-[340px] flex-col items-center justify-center space-y-2 overflow-hidden rounded-[20px] p-8 sm:max-w-[358px] sm:min-w-[358px]">
-                      <div className="absolute -top-[185px] -left-[184px] z-10 h-full w-full -rotate-[90deg] bg-[url('/images/ns-img-501.png')] bg-contain bg-no-repeat" />
                       <h3 className="text-ns-green relative z-20 text-[64px] leading-[1.1] font-light">
                         {testimonial.rating}
                       </h3>

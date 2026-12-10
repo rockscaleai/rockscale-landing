@@ -22,7 +22,7 @@ const UserReview = ({ service }: UserReviewProps) => {
       </div>
       <RevealAnimation delay={0.1}>
         <div className="bg-secondary space-y-6 rounded-[20px] p-8">
-          <figure className="size-16 overflow-hidden rounded-full bg-linear-[180deg,#ffffff_0%,#83e7ee_100%]">
+          <figure className="size-16 overflow-hidden rounded-full bg-[#83e7ee]">
             <Image
               className="size-full object-cover"
               src={service.userReview.image}

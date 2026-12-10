@@ -14,9 +14,6 @@ const TechStack = () => {
     <section className="bg-background-3 dark:bg-background-7 py-16 md:py-20 lg:py-[100px]" aria-labelledby="tech-stack-heading">
       <div className="main-container relative">
         <div className="mx-auto mb-12 max-w-[750px] text-center">
-          <RevealAnimation delay={0.1}>
-            <span className="badge badge-green mb-4">Technology Ecosystem</span>
-          </RevealAnimation>
           <RevealAnimation delay={0.2}>
             <h2 id="tech-stack-heading">Powered by modern infrastructure</h2>
           </RevealAnimation>
@@ -40,10 +37,6 @@ const TechStack = () => {
           </div>
         </RevealAnimation>
         
-        {/* left fade */}
-        <div className="dark:from-background-7 pointer-events-none absolute bottom-0 left-0 top-[150px] w-20 bg-gradient-to-r from-[#f5f4f2] to-transparent md:w-32" aria-hidden="true" />
-        {/* right fade */}
-        <div className="dark:to-background-7 pointer-events-none absolute bottom-0 right-0 top-[150px] w-20 bg-gradient-to-l from-[#f5f4f2] to-transparent md:w-32" aria-hidden="true" />
       </div>
     </section>
   );

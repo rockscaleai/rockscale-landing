@@ -7,8 +7,8 @@ const services = [
   {
     id: '01',
     title: 'AI Strategy & Roadmap',
-    description: 'Identify high-value AI opportunities, assess technical readiness, and build practical deployment roadmaps tailored to your enterprise goals.',
-    phase: 'THINK',
+    description: 'Find the best places where AI can save time and money in your business, with a clear, step-by-step plan.',
+    phase: 'PLAN',
     href: '/services/ai-strategy',
     color: '#25CA22',
     icon: (
@@ -19,8 +19,8 @@ const services = [
   },
   {
     id: '02',
-    title: 'AI-Powered Software Development',
-    description: 'Turn high-value opportunities into production-ready systems. We build LLM applications, custom agents, and intelligent workflows.',
+    title: 'AI Software & Automation',
+    description: 'We build custom AI tools, smart assistants, and automated workflows that plug straight into how your team works.',
     phase: 'BUILD',
     href: '/services/ai-powered-software-development',
     color: '#7E57FD',
@@ -33,8 +33,8 @@ const services = [
   {
     id: '03',
     title: 'Data Engineering & Analytics',
-    description: 'Construct the robust data foundations that make intelligent systems reliable. Modern pipelines, warehouses, and RAG architectures.',
-    phase: 'POWER',
+    description: 'We build reliable data pipelines, central data warehouses, and clear analytics dashboards so your team and AI tools always have accurate data.',
+    phase: 'ORGANIZE',
     href: '/services/data-engineering-analytics',
     color: '#25CA22',
     icon: (
@@ -45,9 +45,9 @@ const services = [
   },
   {
     id: '04',
-    title: 'Forward Deployed Engineer',
-    description: 'Embed elite AI specialists directly into your organization to accelerate implementation and solve your hardest technical challenges.',
-    phase: 'DEPLOY',
+    title: 'Dedicated AI Engineers',
+    description: 'Add experienced AI engineers directly to your team to build faster, solve tough problems, and train your staff.',
+    phase: 'SUPPORT',
     href: '/services/forward-deployed-engineer',
     color: '#7E57FD',
     icon: (
@@ -60,7 +60,7 @@ const services = [
 
 const Services = () => {
   return (
-    <section className="relative overflow-hidden bg-[#061225] py-24 md:py-32 lg:py-40">
+    <section className="relative overflow-hidden bg-[#061225] py-16 md:py-20 lg:py-24">
       
       {/* ── Background Noise & Ambient Glows ── */}
       <div className="pointer-events-none absolute inset-0 z-0 opacity-40 mix-blend-overlay">
@@ -73,13 +73,7 @@ const Services = () => {
 
       <div className="main-container relative z-10">
         {/* Header Section */}
-        <div className="mx-auto mb-20 max-w-[800px] text-center md:mb-24">
-          <RevealAnimation delay={0.1}>
-            <div className="mb-6">
-              <span className="badge badge-green-v2">Core Services</span>
-            </div>
-          </RevealAnimation>
-          
+        <div className="mx-auto mb-12 max-w-[800px] text-center md:mb-14">
           <RevealAnimation delay={0.2}>
             <h2 className="mb-6 text-4xl font-medium tracking-tight text-white md:text-5xl lg:text-[64px] lg:leading-[1.1]">
               What we build for you.
@@ -88,7 +82,7 @@ const Services = () => {
           
           <RevealAnimation delay={0.3}>
             <p className="mx-auto max-w-[700px] text-lg leading-relaxed text-white/70 md:text-xl">
-              From foundational AI strategy to production-ready multi-agent systems and embedded engineering — our four core pillars cover every stage of your AI transformation journey.
+              From figuring out where AI fits in your business to building custom tools and supporting your team—we handle every step.
             </p>
           </RevealAnimation>
         </div>
@@ -107,19 +101,10 @@ const Services = () => {
                 <Link href={service.href} className="group block h-full outline-none">
                   <div className={`relative flex h-full flex-col overflow-hidden rounded-[32px] border border-white/5 bg-white/[0.02] p-10 transition-all duration-500 ease-out hover:-translate-y-2 ${hoverBgColor} ${borderColor} hover:shadow-[0_20px_40px_rgba(0,0,0,0.4)]`}>
                     
-                    {/* Top Section (Icon & Phase) */}
-                    <div className="mb-12 flex items-start justify-between">
+                    {/* Top Section (Icon) */}
+                    <div className="mb-8 flex items-start justify-between">
                       <div className={`flex h-16 w-16 items-center justify-center rounded-2xl ${iconBgColor} ${textColor} transition-transform duration-500 group-hover:scale-110 group-hover:rotate-3`}>
                         {service.icon}
-                      </div>
-                      
-                      <div className="flex flex-col items-end gap-2">
-                        <span className={`text-[10px] font-bold uppercase tracking-widest ${textColor} opacity-60`}>
-                          Phase {service.id}
-                        </span>
-                        <span className="rounded-full border border-white/10 bg-white/5 px-4 py-1.5 text-[11px] font-semibold tracking-widest text-white backdrop-blur-md">
-                          {service.phase}
-                        </span>
                       </div>
                     </div>
                     

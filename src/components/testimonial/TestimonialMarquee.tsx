@@ -34,9 +34,6 @@ const TestimonialMarquee = () => {
           <div className="space-y-8">
             {/* testimonial left marquee  */}
             <div className="relative">
-              <div className="from-background-3 dark:from-background-7 absolute top-0 left-0 z-40 h-full w-[15%] bg-gradient-to-r to-transparent md:w-[20%]" />
-              <div className="from-background-3 dark:from-background-7 absolute top-0 right-0 z-40 h-full w-[15%] bg-gradient-to-l to-transparent md:w-[20%]" />
-
               <Marquee autoFill speed={40} pauseOnHover>
                 <div className="flex items-center gap-8 overflow-hidden">
                   {testimonials.map((testimonial, index) => (
@@ -46,7 +43,7 @@ const TestimonialMarquee = () => {
                         <div className="border-stroke-4 dark:border-stroke-7 my-8 border-b" />
                         {/* avatar  */}
                         <div className="flex items-center gap-3">
-                          <figure className="size-12 overflow-hidden rounded-full bg-(image:--color-gradient-6)">
+                          <figure className="size-12 overflow-hidden rounded-full bg-[#25CA22]">
                             <Image
                               width={48}
                               height={48}
@@ -69,8 +66,6 @@ const TestimonialMarquee = () => {
             {/* testimonial right marquee  */}
 
             <div className="relative">
-              <div className="from-background-3 dark:from-background-7 absolute top-0 left-0 z-40 h-full w-[15%] bg-gradient-to-r to-transparent md:w-[20%]" />
-              <div className="from-background-3 dark:from-background-7 absolute top-0 right-0 z-40 h-full w-[15%] bg-gradient-to-l to-transparent md:w-[20%]" />
               <Marquee autoFill speed={40} direction="right" pauseOnHover>
                 <div className="flex items-center gap-8 overflow-hidden">
                   {testimonials.map((testimonial, index) => (
@@ -80,7 +75,7 @@ const TestimonialMarquee = () => {
                         <div className="border-stroke-4 dark:border-stroke-7 my-8 border-b" />
                         {/* avatar  */}
                         <div className="flex items-center gap-3">
-                          <figure className="size-12 overflow-hidden rounded-full bg-(image:--color-gradient-6)">
+                          <figure className="size-12 overflow-hidden rounded-full bg-[#25CA22]">
                             <Image
                               width={48}
                               height={48}
@@ -103,8 +98,6 @@ const TestimonialMarquee = () => {
 
             {/* testimonial left marquee  */}
             <div className="relative">
-              <div className="from-background-3 dark:from-background-7 absolute top-0 left-0 z-40 h-full w-[15%] bg-gradient-to-r to-transparent md:w-[20%]" />
-              <div className="from-background-3 dark:from-background-7 absolute top-0 right-0 z-40 h-full w-[15%] bg-gradient-to-l to-transparent md:w-[20%]" />
               <Marquee autoFill speed={40} pauseOnHover>
                 <div className="flex items-center gap-8 overflow-hidden">
                   {testimonials.map((testimonial, index) => (
@@ -114,7 +107,7 @@ const TestimonialMarquee = () => {
                         <div className="border-stroke-4 dark:border-stroke-7 my-8 border-b" />
                         {/* avatar  */}
                         <div className="flex items-center gap-3">
-                          <figure className="size-12 overflow-hidden rounded-full bg-(image:--color-gradient-6)">
+                          <figure className="size-12 overflow-hidden rounded-full bg-[#25CA22]">
                             <Image
                               width={48}
                               height={48}

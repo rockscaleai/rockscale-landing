@@ -15,14 +15,11 @@ const QorebitCaseStudyContent = () => {
         <div className="absolute top-0 right-0 -z-10 h-[800px] w-[800px] rounded-full bg-[#7E57FD]/20 blur-[150px] translate-x-1/2 -translate-y-1/2" />
         
         <div className="main-container relative z-10 flex flex-col items-center text-center">
-            <RevealAnimation delay={0.1}>
-              <span className="badge badge-green-v2 mb-6 inline-block uppercase tracking-wider text-[11px] font-bold">Featured Platform</span>
-            </RevealAnimation>
             
             <RevealAnimation delay={0.2}>
               <h1 className="text-5xl font-medium tracking-tight text-white md:text-6xl lg:text-[72px] lg:leading-[1.05] mb-8 max-w-4xl">
                 Qorebit AI <br/>
-                <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#25CA22] to-[#7E57FD]">Infrastructure</span>
+                <span className="text-[#25CA22]">Infrastructure</span>
               </h1>
             </RevealAnimation>
 
@@ -123,9 +120,6 @@ const QorebitCaseStudyContent = () => {
       {/* 5. Custom CTA */}
       <section className="bg-white pt-16 pb-16 md:pt-20 md:pb-32 text-center">
          <div className="main-container max-w-3xl mx-auto">
-            <RevealAnimation delay={0.2} direction="up">
-               <span className="badge badge-green-v2 mb-6 inline-block uppercase tracking-wider text-[11px] font-bold">Unified AI Infrastructure</span>
-            </RevealAnimation>
             <RevealAnimation delay={0.3} direction="up">
                <h2 className="text-4xl md:text-5xl font-bold text-secondary mb-6">Ready to scale your AI operations?</h2>
             </RevealAnimation>

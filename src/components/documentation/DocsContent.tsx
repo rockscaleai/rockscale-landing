@@ -1,5 +1,3 @@
-import gradientImg from '@public/images/ns-img-515.png';
-import Image from 'next/image';
 import Link from 'next/link';
 import RevealAnimation from '../animation/RevealAnimation';
 
@@ -23,9 +21,6 @@ const DocsContent = () => {
             <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
               <RevealAnimation delay={0.4}>
                 <div className="bg-background-2 dark:bg-background-6 relative z-10 space-y-3 overflow-hidden rounded-[20px] px-[42px] py-14">
-                  <div className="md:[1060px] pointer-events-none absolute -top-[110%] -right-[107%] -z-100 size-[650px] -rotate-[138deg] -skew-[10deg] select-none sm:-top-[105%] sm:-right-[65%] md:-top-[112%] md:-right-[99%] lg:-top-[108%] lg:-right-[79%] xl:-top-[107%] xl:-right-[62%]">
-                    <Image src={gradientImg} alt="gradient" />
-                  </div>
                   <h5>Getting started</h5>
                   <ul className="text-tagline-1 text-secondary/60 dark:text-accent/60 list-inside list-disc space-y-3 font-normal">
                     <li>
@@ -75,9 +70,6 @@ const DocsContent = () => {
               </RevealAnimation>
               <RevealAnimation delay={0.5}>
                 <div className="bg-background-2 dark:bg-background-6 relative z-10 space-y-3 overflow-hidden rounded-[20px] px-[42px] py-14">
-                  <div className="md:[1060px] pointer-events-none absolute -top-[110%] -right-[107%] -z-100 size-[650px] -rotate-[138deg] -skew-[10deg] select-none sm:-top-[105%] sm:-right-[65%] md:-top-[112%] md:-right-[99%] lg:-top-[108%] lg:-right-[79%] xl:-top-[107%] xl:-right-[62%]">
-                    <Image src={gradientImg} alt="gradient" />
-                  </div>
                   <h5>User management</h5>
                   <ul className="text-tagline-1 text-secondary/60 dark:text-accent/60 list-inside list-disc space-y-3 font-normal">
                     <li>

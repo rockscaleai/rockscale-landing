@@ -8,8 +8,6 @@ const ExecHero = () => {
     <section
       className="relative z-0 overflow-hidden bg-secondary pt-36 pb-20 md:pt-44 md:pb-24 lg:pt-52 lg:pb-[120px] xl:pt-[220px] xl:pb-[140px]"
       aria-labelledby="executive-ai-training-hero-heading">
-      <div className="absolute inset-0 bg-[url('/images/ns-img-495.png')] bg-cover bg-top bg-no-repeat opacity-20" />
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(126,87,253,0.35),transparent_28%),radial-gradient(circle_at_bottom_right,rgba(56,189,248,0.28),transparent_30%)]" />
       <div className="pointer-events-none absolute top-20 left-[8%] h-32 w-32 rounded-full bg-white/10 blur-3xl" />
       <div className="pointer-events-none absolute right-[10%] top-[18%] h-56 w-56 rounded-full bg-primary/30 blur-[120px]" />
       <div className="pointer-events-none absolute bottom-[8%] left-[18%] h-44 w-44 rounded-full bg-sky-400/20 blur-[100px]" />

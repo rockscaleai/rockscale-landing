@@ -41,8 +41,8 @@ const ProjectCard = ({
               alt={project.title}
               className="object-cover object-left-top transition-transform duration-[1.2s] ease-[cubic-bezier(0.19,1,0.22,1)] group-hover:scale-105 group-hover:blur-[2px]"
             />
-            {/* Gradient Overlay for Text Readability */}
-            <div className="absolute inset-0 bg-gradient-to-t from-[#061225]/80 via-[#061225]/10 to-transparent transition-opacity duration-700 group-hover:opacity-90" />
+            {/* Overlay for Text Readability */}
+            <div className="absolute inset-0 bg-[#061225]/45 transition-opacity duration-700 group-hover:opacity-90" />
             <div className="absolute inset-0 bg-[#25CA22]/10 opacity-0 mix-blend-color transition-opacity duration-700 group-hover:opacity-100" />
           </div>
 
@@ -105,7 +105,7 @@ const Projects = ({ featuredProjects }: { featuredProjects: ICaseStudy[] }) => {
   const [featuredProject, secondProject, thirdProject] = featuredProjects;
 
   return (
-    <section className="relative overflow-hidden bg-[#f4f5f8] py-24 md:py-32 lg:py-40">
+    <section className="relative overflow-hidden bg-[#f4f5f8] py-16 md:py-20 lg:py-24">
       
       {/* ── Background Noise ── */}
       <div className="absolute inset-0 z-0 bg-[url('/images/noise.png')] opacity-[0.03] mix-blend-multiply" />
@@ -113,24 +113,28 @@ const Projects = ({ featuredProjects }: { featuredProjects: ICaseStudy[] }) => {
       <div className="main-container relative z-10">
         
         {/* Header Section */}
-        <div className="mb-16 flex flex-col gap-10 md:mb-24 md:flex-row md:items-end md:justify-between">
+        <div className="mb-10 flex flex-col gap-6 md:mb-14 md:flex-row md:items-end md:justify-between">
           <div className="max-w-[720px] space-y-6">
-            <RevealAnimation delay={0.1}>
-              <span className="badge badge-green">Our Work</span>
-            </RevealAnimation>
             <RevealAnimation delay={0.2}>
               <h2 className="text-4xl font-medium tracking-tight text-secondary md:text-5xl lg:text-[56px] lg:leading-[1.1]">
-                AI solutions powering real business transformation.
+                Real AI solutions built for real businesses.
               </h2>
             </RevealAnimation>
             <RevealAnimation delay={0.3}>
               <p className="max-w-[650px] text-lg leading-relaxed text-secondary/70">
-                A selection of enterprise case studies showcasing how RockScale engineers turn complex AI architectures into secure, production-ready systems with measurable ROI.
+                See how we help growing businesses turn manual work into simple, reliable AI tools that deliver real results.
               </p>
             </RevealAnimation>
           </div>
 
-          
+          <RevealAnimation delay={0.3}>
+            <LinkButton
+              href="/case-studies"
+              className="btn btn-md border-none bg-secondary font-semibold text-white transition-colors hover:bg-[#25CA22] hover:text-secondary"
+            >
+              View All Case Studies
+            </LinkButton>
+          </RevealAnimation>
         </div>
 
         {/* Project Grid */}

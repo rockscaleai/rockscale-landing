@@ -3,10 +3,6 @@ import integrationImage1 from '@public/images/ns-img-179.png';
 import integrationImage2 from '@public/images/ns-img-180.png';
 import integrationImage3 from '@public/images/ns-img-181.png';
 import integrationImage4 from '@public/images/ns-img-182.png';
-import gradient9 from '@public/images/ns-img-501.png';
-import gradient32 from '@public/images/ns-img-520.png';
-import gradient33 from '@public/images/ns-img-521.png';
-import gradient34 from '@public/images/ns-img-522.png';
 import integrationImage2Dark from '@public/images/ns-img-dark-123.png';
 import integrationImage3Dark from '@public/images/ns-img-dark-124.png';
 import integrationImage4Dark from '@public/images/ns-img-dark-125.png';
@@ -54,11 +50,7 @@ const Integration = () => {
               {/* Case Item 1*/}
               <StackCardItem>
                 <div className="max-w-full max-sm:min-h-[433px] lg:max-w-[483px]">
-                  <div className="relative z-[10] overflow-hidden rounded-[20px] p-2.5">
-                    {/* gradient border img  */}
-                    <figure className="pointer-events-none absolute top-[-66%] left-[-52%] z-[-1] w-[600px] rotate-[-41deg] select-none md:top-[-99%] md:left-[-103%] md:w-[900px] xl:w-[1050px]">
-                      <Image src={gradient32} alt="gradient-border" className="h-full w-full object-cover" />
-                    </figure>
+                  <div className="relative z-[10] overflow-hidden rounded-[20px] bg-stroke-1 p-2.5 dark:bg-background-7">
                     <figure className="space-y-6 rounded-xl bg-white p-8">
                       <figcaption className="space-y-2">
                         <h5>Assess & Define Strategy.</h5>
@@ -81,11 +73,7 @@ const Integration = () => {
               {/*Case Item 2*/}
               <StackCardItem>
                 <div className="max-w-full max-sm:min-h-[433px] lg:max-w-[483px]">
-                  <div className="relative z-[10] overflow-hidden rounded-[20px] p-2.5">
-                    {/* gradient border img  */}
-                    <figure className="pointer-events-none absolute top-[-76%] left-[-62%] z-[-1] w-[600px] rotate-[-41deg] select-none md:top-[-111%] md:left-[-103%] md:w-[900px] xl:w-[1050px]">
-                      <Image src={gradient33} alt="gradient-border" className="h-full w-full object-cover" />
-                    </figure>
+                  <div className="relative z-[10] overflow-hidden rounded-[20px] bg-stroke-1 p-2.5 dark:bg-background-7">
                     <figure className="space-y-6 rounded-xl bg-white p-8">
                       <figcaption className="space-y-2">
                         <h5>Build & Integrate.</h5>
@@ -111,11 +99,7 @@ const Integration = () => {
               {/*Case Item 3*/}
               <StackCardItem>
                 <div className="max-w-full max-sm:min-h-[433px] lg:max-w-[483px]">
-                  <div className="relative z-[10] overflow-hidden rounded-[20px] p-2.5">
-                    {/* gradient border img  */}
-                    <figure className="pointer-events-none absolute top-[-75%] left-[-65%] z-[-1] w-[600px] rotate-[-41deg] select-none md:top-[-111%] md:left-[-103%] md:w-[900px] xl:w-[1050px]">
-                      <Image src={gradient34} alt="gradient-border" className="h-full w-full object-cover" />
-                    </figure>
+                  <div className="relative z-[10] overflow-hidden rounded-[20px] bg-stroke-1 p-2.5 dark:bg-background-7">
                     <figure className="space-y-6 rounded-xl bg-white p-8">
                       <figcaption className="space-y-2">
                         <h5>Deploy to Production.</h5>
@@ -141,11 +125,7 @@ const Integration = () => {
               {/*Case Item 4*/}
               <StackCardItem>
                 <div className="max-w-full max-sm:min-h-[433px] lg:max-w-[483px]">
-                  <div className="relative z-[10] overflow-hidden rounded-[20px] p-2.5">
-                    {/* gradient border img  */}
-                    <figure className="pointer-events-none absolute top-[-66%] left-[-30%] z-[-1] w-[600px] rotate-[245deg] select-none max-[376px]:left-[-40%] md:top-[-97%] md:left-[-60%] md:w-[900px] lg:left-[-48%] xl:w-[1050px]">
-                      <Image src={gradient9} alt="gradient-border" className="h-full w-full object-cover" />
-                    </figure>
+                  <div className="relative z-[10] overflow-hidden rounded-[20px] bg-stroke-1 p-2.5 dark:bg-background-7">
                     <figure className="space-y-6 rounded-xl bg-white p-8">
                       <figcaption className="space-y-2">
                         <h5>Monitor & Scale.</h5>

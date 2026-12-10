@@ -12,7 +12,6 @@ import slack from '@public/images/icons/slack.svg';
 import snapchat from '@public/images/icons/snapchat.svg';
 import vlWhite from '@public/images/icons/vl-white.svg';
 import vl from '@public/images/icons/vl.svg';
-import gradient16 from '@public/images/ns-img-508.png';
 import Image from 'next/image';
 import Link from 'next/link';
 import RevealAnimation from '../animation/RevealAnimation';
@@ -20,12 +19,6 @@ import RevealAnimation from '../animation/RevealAnimation';
 const Integration = () => {
   return (
     <section className="dark:bg-background-6 relative z-10 mx-auto my-14 w-[95%] overflow-hidden rounded-4xl bg-white px-10 py-[70px] md:my-20 md:min-h-[740px] md:px-[75px] lg:my-[100px] xl:my-[200px] 2xl:max-w-[1440px]">
-      {/* bottom gradient */}
-      <RevealAnimation delay={0.7} offset={120}>
-        <figure className="pointer-events-none absolute bottom-[-206px] left-[-17%] -z-10 h-full w-full -translate-x-1/2 -rotate-[96deg] select-none max-md:h-[500px] max-md:w-[400px] sm:-bottom-[150px] sm:left-[40%] sm:-rotate-[30deg] md:-bottom-[250px]">
-          <Image src={gradient16} alt="bg" className="h-[224%] w-[115%]" />
-        </figure>
-      </RevealAnimation>
 
       {/* content  */}
       <div className="relative z-10 mx-auto w-fit space-y-[25px] text-center">

@@ -1,8 +1,6 @@
 'use client';
 import { CheckIcon } from '@/icons';
 import { cn } from '@/utils/cn';
-import gradient51 from '@public/images/ns-img-539.png';
-import Image from 'next/image';
 import Link from 'next/link';
 import { useState } from 'react';
 import RevealAnimation from '../animation/RevealAnimation';
@@ -129,12 +127,6 @@ const Pricing = () => {
                       ? 'relative overflow-hidden p-2.5'
                       : 'bg-white p-8 xl:px-14 xl:py-[60px] dark:bg-black',
                   )}>
-                  {/* Featured plan gradient background */}
-                  {plan.planType === 'featured' && (
-                    <figure className="pointer-events-none absolute top-[-20%] left-[-30%] w-[810px] rotate-[30deg] select-none md:top-[-40%] md:left-[-20%] md:w-[950px] lg:top-[-20%] lg:left-[-30%] lg:w-[810px]">
-                      <Image src={gradient51} alt="gradient-bg" className="h-full w-full object-cover" />
-                    </figure>
-                  )}
 
                   <div
                     className={cn(

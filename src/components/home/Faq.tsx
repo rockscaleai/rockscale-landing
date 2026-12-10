@@ -6,39 +6,39 @@ import RevealAnimation from '../animation/RevealAnimation';
 const faqItems = [
   {
     id: '1',
-    question: 'What types of AI and LLM integrations do you specialize in?',
+    question: 'What kind of AI tools do you build?',
     answer:
-      'We build custom LLM applications, retrieval-augmented generation (RAG) systems, AI copilots, document intelligence pipelines, and multi-agent frameworks. We work with leading model providers including OpenAI, Anthropic, Google, and open-source models like LLaMA and Mistral — choosing the right model for your budget, latency, and compliance requirements.',
+      'We build custom AI assistants, document search and review tools, automated workflows, and smart business apps. We choose the best AI models for your budget and privacy needs—including OpenAI, Anthropic, Google, and open-source options.',
   },
   {
     id: '2',
-    question: 'How do you ensure enterprise data security and compliance?',
+    question: 'How do you keep our company data private and secure?',
     answer:
-      'Data security is built into our engineering process from day one. We design all systems with role-based access controls, encryption in transit and at rest, private VPC deployments, and audit logging. We also support GDPR, SOC 2, HIPAA-aligned architectures depending on your sector, and regularly review model behaviour for bias and alignment.',
+      'Your data stays private and is never used to train public AI models. We set up strict access controls, encryption, and private cloud environments tailored to your industry compliance requirements.',
   },
   {
     id: '3',
-    question: 'What data platforms and engineering tools do you work with?',
+    question: 'Can you work with the software and data tools we already use?',
     answer:
-      'Our data engineering practice is platform-agnostic. We regularly work with Snowflake, BigQuery, Databricks, AWS Redshift, and Azure Synapse for warehousing; dbt, Airbyte, Fivetran, and Apache Spark for transformation and pipelines; and Looker, Power BI, and Metabase for business intelligence. We architect around what best fits your data volume, velocity, and team.',
+      'Yes. We connect directly to your existing spreadsheets, databases, CRMs, cloud storage, and dashboards (like AWS, Google Cloud, Azure, Snowflake, or Power BI) so you do not have to start from scratch.',
   },
   {
     id: '4',
-    question: 'How long does a typical enterprise AI deployment take?',
+    question: 'How long does a typical AI project take?',
     answer:
-      'Our discovery and strategy phase typically takes 2–3 weeks. A focused proof-of-concept can be delivered within 4–6 weeks. Full production deployments, including data pipeline buildout and MLOps infrastructure, generally range from 3 to 6 months depending on scope and existing infrastructure maturity. We work in sprints with regular delivery checkpoints.',
+      'Planning and discovery usually take 1–2 weeks. A first working version is typically ready in 4–6 weeks, with full launch and team training completed in 8–10 weeks depending on scope.',
   },
   {
     id: '5',
-    question: 'Do you offer post-deployment support and model optimization?',
+    question: 'Do you support and improve the tools after launch?',
     answer:
-      'Yes. We offer dedicated post-deployment support packages covering model performance monitoring, data drift detection, infrastructure scaling, and ongoing optimization. Many clients engage us on a retained basis to manage continuous improvement of their AI systems as their business data and requirements evolve.',
+      'Yes. We offer ongoing support to monitor accuracy, manage costs, and add new features as your business grows—or we can train your internal team to run everything independently.',
   },
   {
     id: '6',
-    question: 'What does working with RockScale as a consulting partner look like?',
+    question: 'What is it like to work with RockScale?',
     answer:
-      'We act as an embedded technical partner, not a vendor. Our teams integrate closely with your engineers, product managers, and leadership to ensure AI initiatives are business-driven and technically sound. We begin every engagement with a discovery call to align on goals, timelines, and success metrics — then deliver transparently against those commitments.',
+      'We work closely alongside your team with clear timelines, plain-English updates, and zero lock-in. Every project starts with a free 30-minute call to understand your goals and see if AI is the right fit.',
   },
 ];
 
@@ -54,35 +54,30 @@ const Faq = () => {
   };
 
   return (
-    <section className="bg-white py-20 md:py-28 lg:py-32" aria-labelledby="faq-heading">
+    <section className="bg-white py-14 md:py-20" aria-labelledby="faq-heading">
       <div className="main-container">
-        <div className="grid grid-cols-1 gap-16 lg:grid-cols-12 lg:gap-16">
+        <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-14">
           
           {/* Left Column (Sticky Header) */}
           <div className="lg:col-span-4 xl:col-span-5">
             <div className="sticky top-32">
-              <RevealAnimation delay={0.1}>
-                <div className="mb-6">
-                  <span className="badge badge-green-v2">FAQ</span>
-                </div>
-              </RevealAnimation>
               <RevealAnimation delay={0.2}>
-                <h2 id="faq-heading" className="mb-6 text-4xl font-medium tracking-tight text-secondary md:text-5xl lg:text-[52px] lg:leading-[1.1]">
-                  Questions enterprise teams ask us
+                <h2 id="faq-heading" className="mb-5 text-4xl font-medium tracking-tight text-secondary md:text-5xl lg:leading-[1.1]">
+                  Common questions
                 </h2>
               </RevealAnimation>
               <RevealAnimation delay={0.3}>
-                <p className="mb-10 text-lg leading-relaxed text-secondary/70">
-                  Straightforward answers to the technical, operational, and strategic questions we hear most from engineering leaders and executives evaluating AI partners.
+                <p className="mb-8 text-lg leading-relaxed text-secondary/70">
+                  Clear, straightforward answers to the questions businesses ask most before starting an AI project.
                 </p>
               </RevealAnimation>
               <RevealAnimation delay={0.4}>
                 <div className="flex flex-col items-start gap-4 sm:flex-row">
                   <Link
                     href="/contact-us"
-                    className="group relative inline-flex items-center justify-center overflow-hidden rounded-full bg-secondary px-8 py-3.5 font-medium text-white transition-all duration-300 hover:bg-[#25CA22] hover:shadow-[0_0_20px_rgba(37,202,34,0.3)]"
+                    className="group relative inline-flex items-center justify-center overflow-hidden rounded-full bg-secondary px-8 py-3.5 font-medium text-white transition-all duration-300 hover:bg-[#25CA22] hover:text-secondary"
                   >
-                    <span>Talk to our experts</span>
+                    <span>Book a Free AI Call</span>
                     <svg
                       className="ml-2 h-4 w-4 transition-transform duration-300 group-hover:translate-x-1"
                       fill="none"

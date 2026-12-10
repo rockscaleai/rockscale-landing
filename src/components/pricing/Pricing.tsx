@@ -1,5 +1,3 @@
-import gradient4 from '@public/images/ns-img-496.png';
-import Image from 'next/image';
 import Link from 'next/link';
 import RevealAnimation from '../animation/RevealAnimation';
 const Pricing = () => {
@@ -106,9 +104,6 @@ const Pricing = () => {
               <RevealAnimation delay={0.6}>
                 <div>
                   <div className="bg-secondary dark:bg-background-5 relative space-y-8 overflow-hidden rounded-[20px] px-6 py-8">
-                    <div className="absolute -top-28 -right-20 z-0 h-full w-full">
-                      <Image src={gradient4} alt="pricing bg" priority />
-                    </div>
                     <div>
                       <p className="text-tagline-1 text-accent/60 mb-3 font-medium">Advanced</p>
                       <h3 className="text-heading-5 text-accent font-normal">$99</h3>

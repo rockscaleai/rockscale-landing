@@ -41,7 +41,7 @@ const GlobalDelivery = () => {
             <div className="relative overflow-hidden rounded-[24px] bg-secondary dark:bg-background-7 p-10 flex flex-col gap-6 border border-stroke-1 dark:border-stroke-7">
               {/* Simple globe illustration using CSS */}
               <div className="relative mx-auto flex size-52 items-center justify-center rounded-full border-4 border-white/20">
-                <div className="absolute inset-0 rounded-full bg-gradient-to-br from-white/10 to-white/5" />
+                <div className="absolute inset-0 rounded-full bg-white/10" />
                 <svg width="180" height="180" viewBox="0 0 200 200" fill="none" className="opacity-60">
                   <circle cx="100" cy="100" r="90" stroke="white" strokeWidth="1" strokeDasharray="4 4"/>
                   <ellipse cx="100" cy="100" rx="50" ry="90" stroke="white" strokeWidth="1" strokeDasharray="4 4"/>

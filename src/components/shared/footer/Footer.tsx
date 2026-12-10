@@ -6,7 +6,6 @@ import facebook from '@public/images/icons/facebook.svg';
 import instagram from '@public/images/icons/instagram.svg';
 import linkedin from '@public/images/icons/linkedin.svg';
 import youtube from '@public/images/icons/youtube.svg';
-import gradientImg from '@public/images/ns-img-532.png';
 import darkLogo from '@public/images/rockscale-logo-no-bg.png';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -15,12 +14,6 @@ import FooterDivider from './FooterDivider';
 const Footer = ({ className }: { className?: string }) => {
   return (
     <footer className={cn('bg-secondary relative z-0 overflow-hidden', className)}>
-      <RevealAnimation delay={0.3} offset={50} direction="up">
-        <figure className="pointer-events-none absolute -top-[1320px] left-1/2 -z-1 size-[1635px] -translate-x-1/2 select-none">
-          <Image src={gradientImg} alt="footer gradient" className="size-full object-cover" />
-        </figure>
-      </RevealAnimation>
-
       <div className="main-container px-5">
         <div className="grid grid-cols-12 justify-between gap-x-0 gap-y-16 pt-16 pb-12 xl:pt-[90px]">
 

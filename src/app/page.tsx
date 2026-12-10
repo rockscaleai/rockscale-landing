@@ -4,7 +4,6 @@ import IndustrySolutions from '@/components/home/IndustrySolutions';
 import Journey from '@/components/home/Journey';
 import Projects from '@/components/home/Projects';
 import Services from '@/components/home/Services';
-import Testimonial from '@/components/home/Testimonial';
 import TrustedBy from '@/components/home/TrustedBy';
 import WhyChooseUs from '@/components/home/WhyChooseUs';
 import { defaultMetadata } from '@/utils/generateMetaData';
@@ -52,10 +51,7 @@ const page = () => {
       {/* 7. Featured Case Studies */}
       <Projects featuredProjects={featuredProjects} />
 
-      {/* 9. Client Testimonials */}
-      <Testimonial />
-
-      {/* 10. Final CTA */}
+      {/* 8. Final CTA */}
       <CTA />
     </main>
   );

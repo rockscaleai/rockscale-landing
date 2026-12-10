@@ -4,19 +4,19 @@ import Image from 'next/image';
 import RevealAnimation from '../animation/RevealAnimation';
 
 const storyHighlights = [
-  'AI initiatives tied to real business priorities',
-  'Engineering, data, and cloud expertise in one team',
-  'Production-ready delivery with measurable business outcomes',
+  'AI projects tied directly to real business goals',
+  'Strategy, software, and data expertise in one team',
+  'Practical tools built to work reliably every day',
 ];
 
 const OurStory = () => {
   return (
     <section
-      className="relative overflow-hidden bg-background-3 py-16 md:py-24 lg:py-32"
+      className="relative overflow-hidden bg-background-3 py-14 md:py-20"
       aria-labelledby="our-story-heading"
     >
       <div className="main-container relative z-10">
-        <div className="grid grid-cols-1 items-center gap-14 lg:grid-cols-2 lg:gap-20 xl:gap-24">
+        <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-16">
           
           {/* Image Side */}
           <div className="order-2 lg:order-1">
@@ -33,8 +33,8 @@ const OurStory = () => {
                     quality={90}
                   />
                   
-                  {/* Overlay Gradient */}
-                  <div className="absolute inset-0 bg-gradient-to-t from-secondary/90 via-secondary/10 to-transparent" />
+                  {/* Overlay */}
+                  <div className="absolute inset-0 bg-secondary/50" />
                   
                   {/* Embedded Callout */}
                   <div className="absolute bottom-0 left-0 w-full p-6 md:p-10">
@@ -59,27 +59,21 @@ const OurStory = () => {
           {/* Text Side */}
           <div className="order-1 lg:order-2">
             <div className="mx-auto max-w-[580px] lg:mx-0">
-              <RevealAnimation delay={0.1}>
-                <div className="mb-6">
-                  <span className="badge badge-green-v2">Our Story</span>
-                </div>
-              </RevealAnimation>
-              
               <RevealAnimation delay={0.2}>
-                <h2 id="our-story-heading" className="mb-8 text-4xl font-medium tracking-tight text-secondary md:text-5xl lg:text-[56px] lg:leading-[1.1]">
+                <h2 id="our-story-heading" className="mb-6 text-4xl font-medium tracking-tight text-secondary md:text-5xl lg:leading-[1.1]">
                   Why RockScale exists
                 </h2>
               </RevealAnimation>
               
               <RevealAnimation delay={0.3}>
-                <p className="mb-6 text-lg leading-relaxed text-secondary/70">
-                  Businesses today have more data than ever before, but most still operate with fragmented systems, manual processes, and underused intelligence. While AI adoption is accelerating, moving from experimentation to dependable business value remains the hard part.
+                <p className="mb-5 text-lg leading-relaxed text-secondary/70">
+                  Most businesses have plenty of data, yet still rely on disconnected tools and slow manual work. Turning AI ideas into dependable everyday tools is where most teams get stuck.
                 </p>
               </RevealAnimation>
               
               <RevealAnimation delay={0.4}>
-                <p className="mb-10 text-lg leading-relaxed text-secondary/70">
-                  RockScale was built to bridge that gap. We combine <strong className="font-semibold text-secondary">AI engineering, data infrastructure, and cloud expertise</strong> under one roof — giving organizations the technical depth and strategic clarity to move faster and build with confidence.
+                <p className="mb-8 text-lg leading-relaxed text-secondary/70">
+                  RockScale was built to bridge that gap. We bring <strong className="font-semibold text-secondary">AI software, clean data, and clear strategy</strong> together in one team so you can move faster with confidence.
                 </p>
               </RevealAnimation>
 
